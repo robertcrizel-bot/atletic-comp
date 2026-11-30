@@ -530,7 +530,7 @@
         @media (max-width: 767px) {
             #inicio #hero-slide-img {
                 object-position: center 25% !important;
-                opacity: 0.8 !important;
+                opacity: 0.85 !important;
             }
 
         }
@@ -724,7 +724,7 @@
              3.2 HERO SECTION — LAYOUT EDITORIAL ASSIMÉTRICO + CARDS FLUTUANTES
         ========================================================= -->
         <section id="inicio" class="relative min-h-[88vh] flex flex-col justify-start overflow-hidden pt-16 sm:pt-20 pb-6 px-4 sm:px-6 lg:px-10">
-<div id="hero-bg" class="absolute inset-0 z-0"><img id="hero-slide-img" src="atleticcomp.oficial/google_maps/maps_001.jpg" alt="Estrutura da Academia Atletic Comp" style="transition: opacity 900ms ease-in-out; will-change: opacity;" class="w-full h-full object-cover opacity-80"><div class="absolute inset-0 bg-gradient-to-r from-[#061326]/90 via-[#081A31]/65 to-transparent"></div><div class="absolute inset-0 bg-gradient-to-t from-[#061326]/90 via-transparent to-[#061326]/30"></div></div>
+<div id="hero-bg" class="absolute inset-0 z-0"><img id="hero-slide-img" src="atleticcomp.oficial/google_maps/maps_001.jpg" alt="Estrutura da Academia Atletic Comp" style="transition: opacity 900ms ease-in-out; will-change: opacity;" class="w-full h-full object-cover opacity-[.85]"><div class="absolute inset-0 bg-gradient-to-r from-[#061326]/90 via-[#081A31]/65 to-transparent"></div><div class="absolute inset-0 bg-gradient-to-t from-[#061326]/90 via-transparent to-[#061326]/30"></div></div>
 <div class="absolute top-1/4 -left-24 w-96 h-96 bg-electric/25 rounded-full blur-[140px] pointer-events-none z-0"></div>
 <div class="relative z-10 max-w-7xl mx-auto w-full pt-2 pb-5 lg:pt-3 lg:pb-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
 <div class="lg:col-span-7 reveal"><div class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-electric/20 border border-electric/40 text-white text-xs font-bold uppercase tracking-widest mb-4"><span class="w-2 h-2 rounded-full bg-energy"></span> São José do Rio Pardo • Av. Santos Dumont, 444</div>
@@ -1258,7 +1258,7 @@
                         img.style.objectPosition = targetIndex === 0 ? 'center top' : '';
                         img.src = nextSrc;
                         requestAnimationFrame(() => {
-                            if (currentHeroSlide === targetIndex) img.style.opacity = '0.8';
+                            if (currentHeroSlide === targetIndex) img.style.opacity = '0.85';
                         });
                     }, 500);
                 };
