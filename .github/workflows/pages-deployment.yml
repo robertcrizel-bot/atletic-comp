@@ -51,5 +51,5 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy .deploy --project-name=atletic-comp --branch=main
+          command: pages deploy .deploy --project-name=atletic-comp --branch=atletic-comp
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
