@@ -1,531 +1,2467 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Academia Atletic Comp | Musculação, Natação & Bike Indoor em São José do Rio Pardo</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Inter', 'sans-serif'] },
-          colors: {
-            brand: {
-              dark: '#060a12',
-              card: '#0e1525',
-              cyan: '#0ea5e9',
-              orange: '#f97316'
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Atletic Comp | Movimento, Saúde e Bem-estar</title>
+    <meta name="description" content="Academia Atletic Comp em São José do Rio Pardo. Musculação, natação, hidroginástica, bike indoor e aulas para diferentes idades. Agende uma aula experimental.">
+    <meta name="theme-color" content="#061326">
+    <link rel="icon" href="atleticcomp.oficial/perfil_avatar.jpg">
+    <link rel="apple-touch-icon" href="atleticcomp.oficial/perfil_avatar.jpg">
+
+    <!-- Schema.org LocalBusiness / ExerciseGym (RNF04) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ExerciseGym",
+      "name": "Academia Atletic Comp",
+      "description": "para todas as idades de história unindo estrutura renovada, musculação e aulas coletivas de alta energia: Jump, Ritbox, Funcional e Ritmos.",
+      "priceRange": "$$",
+      "openingHours": [
+        "Mo-Fr 06:00-22:00",
+        "Sa 08:00-13:00"
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Montserrat (Display Cinematográfico) & Inter (Corpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#061326',
+                        night: '#0B1F3A',
+                        royal: '#0B4F91',
+                        electric: '#1686D9',
+                        magenta: '#E53935',
+                        energy: '#F44336',
+                        gold: '#C62828',
+                        lavender: '#B8CCE3',
+                    },
+                    fontFamily: {
+                        display: ['Montserrat', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glow-purple': '0 0 40px -10px rgba(22, 134, 217, 0.55)',
+                        'glow-yellow': '0 0 30px -5px rgba(244, 67, 54, 0.45)',
+                        'glow-magenta': '0 0 40px -10px rgba(229, 57, 53, 0.45)',
+                    }
+                }
             }
-          }
         }
-      }
-    }
-  </script>
+    </script>
+
+    <style>
+        @media (max-width: 767px) {
+            section[id] { scroll-margin-top: 40px; }
+        }
+        /* =========================================================
+           ESTILOS CINEMATOGRÁFICOS & MOTION DESIGN
+        ========================================================= */
+        :root {
+            color-scheme: dark;
+        }
+
+        body {
+            background-color: #081A31;
+            background-image:
+                radial-gradient(circle at 15% 20%, rgba(11, 79, 145, 0.45) 0%, transparent 45%),
+                radial-gradient(circle at 85% 50%, rgba(22, 134, 217, 0.28) 0%, transparent 50%),
+                radial-gradient(circle at 25% 85%, rgba(229, 57, 53, 0.22) 0%, transparent 45%),
+                linear-gradient(180deg, #07152A 0%, #170B28 35%, #140A24 70%, #07152A 100%);
+            background-attachment: fixed;
+            color: #FFFFFF;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Sofisticado */
+        .glass-card {
+            background: rgba(28, 14, 46, 0.62);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: border-color 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(22, 134, 217, 0.55);
+            box-shadow: 0 20px 40px -15px rgba(11, 79, 145, 0.45);
+        }
+
+        /* Header Scroll State */
+        .header-scrolled {
+            background: rgba(11, 7, 16, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Efeito Sheen (Brilho Cinematográfico) em Botões Primários */
+        .btn-energy {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-energy::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transform: skewX(-25deg);
+            transition: left 0.65s ease;
+        }
+
+        .btn-energy:hover::after {
+            left: 140%;
+        }
+
+        /* Borda Gradiente Iluminada para Plano Destaque */
+        .plan-featured {
+            position: relative;
+            background: linear-gradient(180deg, rgba(23, 12, 36, 0.95) 0%, rgba(11, 7, 16, 0.98) 100%);
+        }
+
+        .plan-featured::before {
+            content: '';
+            position: absolute;
+            inset: -1.5px;
+            border-radius: 1.5rem;
+            padding: 1.5px;
+            background: linear-gradient(135deg, #F44336 0%, #1686D9 50%, #E53935 100%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Delays escalonados */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Gradiente de texto */
+        .text-gradient-purple {
+            background: linear-gradient(135deg, #FFFFFF 0%, #B8CCE3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Scrollbar personalizada */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #061326;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0B4F91;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1686D9;
+        }
+
+        /* Respeito a prefers-reduced-motion (Seção 6 do PRD) */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+
+    <!-- =========================================================
+         STUDIO FACTORY — ESTILOS ISOLADOS (REMOVIDOS NO SITE FINAL)
+    ========================================================= -->
+    <style data-studio-factory="true">
+        /* Botão flutuante discreto no canto inferior esquerdo */
+        #sf-launcher {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            z-index: 9990;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 18px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #0B1F3A 0%, #0B4F91 100%);
+            border: 1px solid rgba(244, 67, 54, 0.55);
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 24px rgba(22, 134, 217, 0.45);
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        #sf-launcher:hover {
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), 0 0 30px rgba(244, 67, 54, 0.35);
+        }
+        #sf-launcher .sf-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 999px;
+            background: #F44336;
+            box-shadow: 0 0 10px #F44336;
+        }
+
+        /* Ajustes temporários quando o Studio está ativo */
+        body.sf-active-mode {
+            padding-top: 56px !important;
+        }
+        body.sf-active-mode #main-header {
+            top: 56px !important;
+        }
+        body.sf-active-mode.sf-drag-cursor * {
+            cursor: grab !important;
+        }
+
+        /* Destaque de Hover e Seleção no Canvas */
+        .sf-hover {
+            outline: 1.5px dashed rgba(244, 67, 54, 0.85) !important;
+            outline-offset: 2px !important;
+        }
+        .sf-selected {
+            outline: 2.5px solid #F44336 !important;
+            outline-offset: 3px !important;
+            box-shadow: 0 0 0 4px rgba(22, 134, 217, 0.35) !important;
+        }
+        .sf-editing-text {
+            outline: 2.5px solid #00E5FF !important;
+            cursor: text !important;
+        }
+
+        /* Barra Superior do Studio */
+        #sf-toolbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 56px;
+            z-index: 9995;
+            background: rgba(11, 7, 16, 0.96);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(244, 67, 54, 0.25);
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 14px;
+            gap: 10px;
+            font-family: 'Inter', sans-serif;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+        }
+        #sf-toolbar.sf-open {
+            display: flex;
+        }
+
+        .sf-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 11px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #FFFFFF;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .sf-btn:hover {
+            background: rgba(22, 134, 217, 0.35);
+            border-color: rgba(244, 67, 54, 0.5);
+        }
+        .sf-btn.sf-btn-active {
+            background: #F44336;
+            color: #061326;
+            border-color: #F44336;
+            font-weight: 800;
+        }
+        .sf-btn.sf-btn-primary {
+            background: #F44336;
+            color: #061326;
+            border-color: #F44336;
+            font-weight: 800;
+        }
+        .sf-btn.sf-btn-primary:hover {
+            background: #C62828;
+        }
+        .sf-btn.sf-btn-purple {
+            background: linear-gradient(135deg, #0B4F91, #1686D9);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: #FFFFFF;
+            font-weight: 700;
+        }
+        .sf-btn.sf-btn-danger {
+            background: rgba(229, 57, 53, 0.2);
+            border-color: rgba(229, 57, 53, 0.5);
+            color: #FF80AB;
+        }
+        .sf-btn.sf-btn-danger:hover {
+            background: #E53935;
+            color: #FFFFFF;
+        }
+
+        /* Painel Inspetor Lateral Direito */
+        #sf-inspector {
+            position: fixed;
+            top: 66px;
+            right: 12px;
+            bottom: 12px;
+            width: 330px;
+            max-width: calc(100vw - 24px);
+            z-index: 9994;
+            background: rgba(16, 9, 26, 0.96);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 18px;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+            font-family: 'Inter', sans-serif;
+            color: #FFFFFF;
+        }
+        #sf-inspector.sf-open {
+            display: flex;
+        }
+        .sf-inspector-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .sf-field-label {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #B8CCE3;
+            margin-bottom: 5px;
+        }
+        .sf-input, .sf-select, .sf-textarea {
+            width: 100%;
+            background: rgba(11, 7, 16, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 10px;
+            padding: 8px 10px;
+            color: #FFFFFF;
+            font-size: 12px;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+        .sf-input:focus, .sf-select:focus, .sf-textarea:focus {
+            border-color: #F44336;
+        }
+        .sf-range {
+            width: 100%;
+            accent-color: #F44336;
+            cursor: pointer;
+        }
+        .sf-tab-btn {
+            flex: 1;
+            padding: 8px 4px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #B8CCE3;
+            border-bottom: 2px solid transparent;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: transparent;
+        }
+        .sf-tab-btn.sf-tab-active {
+            color: #F44336;
+            border-bottom-color: #F44336;
+            background: rgba(244, 67, 54, 0.06);
+        }
+        .sf-swatch {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            cursor: pointer;
+            transition: transform 0.15s;
+        }
+        .sf-swatch:hover {
+            transform: scale(1.15);
+            border-color: #F44336;
+        }
+
+        /* Barra Flutuante Rápida no Elemento Selecionado */
+        #sf-quick-bar {
+            position: fixed;
+            z-index: 9993;
+            display: none;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 6px;
+            border-radius: 10px;
+            background: #0B1F3A;
+            border: 1px solid #F44336;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+            font-family: 'Inter', sans-serif;
+        }
+        #sf-quick-bar button {
+            padding: 4px 7px;
+            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.08);
+            color: #FFFFFF;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+        }
+        #sf-quick-bar button:hover {
+            background: #F44336;
+            color: #061326;
+        }
+        #sf-quick-drag {
+            cursor: grab !important;
+            background: rgba(244, 67, 54, 0.2) !important;
+            color: #F44336 !important;
+        }
+
+        /* Toast de feedback do Studio */
+        #sf-toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            z-index: 9999;
+            background: #0B1F3A;
+            border: 1px solid #F44336;
+            color: #FFFFFF;
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.25s ease;
+        }
+        #sf-toast.sf-show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Modal de Exportação / Configurações Globais */
+        #sf-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 9998;
+            background: rgba(11, 7, 16, 0.85);
+            backdrop-filter: blur(12px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+        #sf-modal.sf-open {
+            display: flex;
+        }
+    </style>
+
+    <style>
+        @media (max-width: 767px) {
+            #manifesto .manifesto-card-photo {
+                object-position: center calc(50% + 32px) !important;
+            }
+        }
+
+        @media (max-width: 767px) {
+            #inicio .hero-mobile-booking-cta { position: relative; top: 48px; }
+        }
+
+        @media (max-width: 767px) {
+            #inicio #hero-slide-controls { visibility: hidden !important; }
+        }
+
+        /* Ajuste exclusivo do carrossel do topo no mobile */
+        @media (max-width: 767px) {
+            #inicio #hero-bg {
+                height: min(38vh, 300px);
+                bottom: auto;
+            }
+            #inicio #hero-slide-img {
+                object-position: center 25% !important;
+                opacity: 0.85 !important;
+            }
+        }
+    </style>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-orange selection:text-white overflow-x-hidden">
+<body class="text-white antialiased selection:bg-energy selection:text-obsidian relative">
 
-  <!-- Barra de Navegação Fixa -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-brand-dark/85 backdrop-blur-md border-b border-slate-800/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
-      <a href="#inicio" class="flex items-center gap-3 group">
-        <img
-          src="atleticcomp.oficial/perfil_avatar.jpg"
-          onerror="this.src='https://placehold.co/96x96/0ea5e9/ffffff?text=AC'"
-          alt="Logo Atletic Comp"
-          class="w-11 h-11 rounded-full object-cover border-2 border-brand-cyan group-hover:border-brand-orange transition"
-        />
-        <div>
-          <span class="text-lg sm:text-xl font-black tracking-tight text-white block leading-none">
-            ATLETIC <span class="text-brand-cyan">COMP</span>
-          </span>
-          <span class="text-[11px] text-slate-400 font-medium tracking-wider uppercase">São José do Rio Pardo</span>
-        </div>
-      </a>
-
-      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-300">
-        <a href="#modalidades" class="hover:text-brand-cyan transition">Modalidades</a>
-        <a href="#estrutura" class="hover:text-brand-cyan transition">Estrutura & Vídeos</a>
-        <a href="#bar" class="hover:text-brand-cyan transition">Bar & Nutrição</a>
-        <a href="#avaliacoes" class="hover:text-brand-cyan transition">Avaliações (4,7 ★)</a>
-        <a href="#horarios" class="hover:text-brand-cyan transition">Horários & Local</a>
-      </nav>
-
-      <a
-        href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Academia%20Atletic%20Comp%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental!"
-        target="_blank"
-        rel="noopener"
-        class="px-4 sm:px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-orange-500 text-white text-xs sm:text-sm font-extrabold shadow-lg shadow-orange-600/25 transition flex items-center gap-2 shrink-0"
-      >
-        <span>Aula Experimental</span>
-        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-      </a>
-    </div>
-  </header>
-
-  <!-- Hero Section com Vídeo Real de Fundo -->
-  <section id="inicio" class="relative min-h-[92vh] pt-28 pb-16 flex items-center overflow-hidden">
-    <video
-      src="atleticcomp.oficial/2878622328196831558.mp4"
-      poster="atleticcomp.oficial/google_maps/maps_001.jpg"
-      autoplay muted loop playsinline
-      class="absolute inset-0 w-full h-full object-cover opacity-35 scale-105"
-    ></video>
-    <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/90 to-brand-dark/40"></div>
-    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-brand-dark/60"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-cyan/15 border border-brand-cyan/35 text-brand-cyan text-xs font-bold">
-          <span>★ 4,7 NO GOOGLE (75 AVALIAÇÕES)</span>
-          <span class="text-slate-600">•</span>
-          <span>ABERTA ATÉ MEIA-NOITE</span>
-        </div>
-
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.08] tracking-tight">
-          Sua melhor versão começa na <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-orange">Atletic Comp.</span>
-        </h1>
-
-        <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-          Musculação completa, natação do bebê à melhor idade, hidroginástica e bike indoor em São José do Rio Pardo. Professores atenciosos, estrutura higienizada e horários estendidos até 00h.
-        </p>
-
-        <div class="flex flex-wrap gap-4 pt-2">
-          <a
-            href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Quero%20agendar%20minha%20aula%20experimental%20na%20Atletic%20Comp!"
-            target="_blank"
-            rel="noopener"
-            class="px-7 py-4 rounded-2xl bg-brand-orange hover:bg-orange-500 text-white font-extrabold text-sm sm:text-base shadow-xl shadow-orange-600/30 transition"
-          >
-            Agendar Aula Experimental Grátis
-          </a>
-          <a
-            href="#estrutura"
-            class="px-7 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-white font-bold text-sm sm:text-base transition"
-          >
-            Ver Vídeos & Espaço
-          </a>
-        </div>
-
-        <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg border-t border-slate-800/90">
-          <div>
-            <p class="text-2xl sm:text-3xl font-black text-white">05h30–00h</p>
-            <p class="text-xs text-slate-400">Terça a Sexta-feira</p>
-          </div>
-          <div>
-            <p class="text-2xl sm:text-3xl font-black text-brand-cyan">4,7 ★</p>
-            <p class="text-xs text-slate-400">Nota no Google Maps</p>
-          </div>
-          <div>
-            <p class="text-2xl sm:text-3xl font-black text-brand-orange">+4</p>
-            <p class="text-xs text-slate-400">Modalidades Completas</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card Destaque Lateral -->
-      <div class="lg:col-span-5">
-        <div class="rounded-3xl bg-brand-card/90 backdrop-blur-md border border-slate-800 p-5 sm:p-6 shadow-2xl space-y-4">
-          <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-black">
-            <img
-              src="atleticcomp.oficial/google_maps/maps_002.jpg"
-              onerror="this.src='atleticcomp.oficial/2877153968897285372.webp'"
-              alt="Estrutura Atletic Comp"
-              class="w-full h-full object-cover"
-            />
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-dark/85 text-brand-cyan text-xs font-bold border border-brand-cyan/30">
-              Av. Santos Dumont, 444
-            </span>
-          </div>
-          <div class="space-y-2">
-            <h3 class="text-lg font-bold text-white">Formando Campeões e Saúde</h3>
-            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-              Do bebê à melhor idade — incluindo talentos revelados na nossa piscina que hoje defendem clubes como o Sport Club Corinthians.
-            </p>
-          </div>
-          <div class="flex items-center justify-between pt-2 border-t border-slate-800 text-xs text-slate-300">
-            <span>📍 Jardim Aeroporto, SJRP</span>
-            <a href="#horarios" class="text-brand-orange font-bold hover:underline">Ver horários →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Modalidades -->
-  <section id="modalidades" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-      <span class="text-xs font-extrabold uppercase tracking-widest text-brand-cyan">Treino Completo em Um Só Lugar</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-white">Nossas Modalidades</h2>
-      <p class="text-sm sm:text-base text-slate-400">Acompanhamento próximo com professores qualificados para cada objetivo e faixa etária.</p>
+    <!-- Camada Global de Iluminação Cinematográfica (mesmo efeito do Hero em todo o site) -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute top-[18%] -left-32 w-[520px] h-[520px] bg-electric/30 rounded-full blur-[150px]"></div>
+        <div class="absolute top-[48%] -right-32 w-[520px] h-[520px] bg-magenta/22 rounded-full blur-[160px]"></div>
+        <div class="absolute bottom-[8%] left-1/4 w-[600px] h-[420px] bg-royal/40 rounded-full blur-[160px]"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07152A]/40 via-royal/20 to-[#07152A]/40"></div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-      <!-- Card 1: Musculação -->
-      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-orange/60 transition overflow-hidden flex flex-col">
-        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
-          <img
-            src="atleticcomp.oficial/google_maps/maps_003.jpg"
-            onerror="this.src='atleticcomp.oficial/2925633518635138811.jpg'"
-            alt="Musculação Atletic Comp"
-            class="w-full h-full object-cover hover:scale-105 transition duration-500"
-          />
-        </div>
-        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Força & Hipertrofia</span>
-            <h3 class="text-xl font-extrabold text-white mt-1">Musculação</h3>
-            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
-              Equipamentos conservados e higienizados, treinos personalizados e professores presentes no salão do início ao fim.
-            </p>
-          </div>
-          <a href="https://wa.me/5519988475441?text=Quero%20saber%20os%20planos%20de%20Muscula%C3%A7%C3%A3o!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-orange hover:underline">
-            Consultar planos →
-          </a>
-        </div>
-      </div>
+    <!-- =========================================================
+         HEADER FLUTUANTE
+    ========================================================= -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Logotipo oficial -->
+            <a href="#inicio" class="flex items-center group focus:outline-none" aria-label="Academia Atletic Comp - início">
+                <img src="atleticcomp.oficial/perfil_avatar.jpg" alt="Academia Atletic Comp" class="w-36 sm:w-44 h-auto object-contain transition-transform group-hover:scale-[1.03]" fetchpriority="high">
+            </a>
 
-      <!-- Card 2: Natação -->
-      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 transition overflow-hidden flex flex-col">
-        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
-          <img
-            src="atleticcomp.oficial/2877153968897285372.webp"
-            onerror="this.src='atleticcomp.oficial/google_maps/maps_004.jpg'"
-            alt="Natação Atletic Comp"
-            class="w-full h-full object-cover hover:scale-105 transition duration-500"
-          />
-        </div>
-        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-cyan">Bebês, Infantil & Adulto</span>
-            <h3 class="text-xl font-extrabold text-white mt-1">Natação</h3>
-            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
-              Segurança aquática desde a infância até o aperfeiçoamento técnico e formação de atletas de campeonato.
-            </p>
-          </div>
-          <a href="https://wa.me/5519988475441?text=Quero%20informa%C3%A7%C3%B5es%20sobre%20aulas%20de%20Nata%C3%A7%C3%A3o!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-cyan hover:underline">
-            Ver turmas e idades →
-          </a>
-        </div>
-      </div>
+            <!-- Navegação Desktop -->
+            <nav class="hidden lg:flex items-center gap-7" aria-label="Navegação Principal">
+                <a href="#modalidades" class="text-sm font-medium text-lavender hover:text-white transition-colors">Modalidades</a>
+                <a href="#manifesto" class="text-sm font-medium text-lavender hover:text-white transition-colors">Estrutura</a>
+                <a href="#planos" class="text-sm font-medium text-lavender hover:text-white transition-colors">Planos</a>
+                <a href="#horarios" class="text-sm font-medium text-lavender hover:text-white transition-colors">Horários</a>
+                <a href="#contato" class="text-sm font-medium text-lavender hover:text-white transition-colors">Onde fica</a>
+            </nav>
 
-      <!-- Card 3: Hidroginástica -->
-      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 transition overflow-hidden flex flex-col">
-        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
-          <img
-            src="atleticcomp.oficial/3578135880329919334_3578135860541271898.jpg"
-            onerror="this.src='atleticcomp.oficial/google_maps/maps_005.jpg'"
-            alt="Hidroginástica Atletic Comp"
-            class="w-full h-full object-cover hover:scale-105 transition duration-500"
-          />
-        </div>
-        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-cyan">Saúde & Bem-estar</span>
-            <h3 class="text-xl font-extrabold text-white mt-1">Hidroginástica</h3>
-            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
-              Turmas animadas manhã, tarde e noite! Zero impacto articular, condicionamento físico e muita integração.
-            </p>
-          </div>
-          <a href="https://wa.me/5519988475441?text=Quero%20saber%20os%20hor%C3%A1rios%20de%20Hidrogin%C3%A1stica!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-cyan hover:underline">
-            Conhecer horários →
-          </a>
-        </div>
-      </div>
+            <!-- CTA Desktop estilo Pill com ícone circular & Botão Menu Mobile -->
+            <div class="flex items-center gap-3">
+                <button onclick="openBookingModal('Aula Experimental Gratuita')" class="hidden sm:inline-flex items-center gap-2.5 bg-energy hover:bg-gold text-obsidian font-display font-extrabold text-xs tracking-wide pl-5 pr-2 py-2 rounded-full btn-energy shadow-glow-yellow cursor-pointer">
+                    <span>Agendar aula grátis</span>
+                    <span class="w-7 h-7 rounded-full bg-obsidian text-energy flex items-center justify-center">
+                        <svg viewBox="0 0 448 512" class="w-3.5 h-3.5" aria-hidden="true" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 254c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.3 27.2 105.4 27.2h.1c122.4 0 222-99.5 222-222 0-59.3-23.1-115.1-65-157zM223.9 438.7c-32.9 0-65.2-8.8-93.3-25.5l-6.7-4-70.3 18.5 18.8-68.5-4.4-7C49.5 322.4 40 288.6 40 254 40 152.5 122.5 70 224 70c49.2 0 95.4 19.2 130.2 54 34.8 34.8 54 81.1 53.9 130.2 0 101.6-82.5 184.5-184.2 184.5zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.5 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/></svg>
+                    </span>
+                </button>
 
-      <!-- Card 4: Bike Indoor / Spinning -->
-      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-orange/60 transition overflow-hidden flex flex-col">
-        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
-          <img
-            src="atleticcomp.oficial/google_maps/maps_006.jpg"
-            onerror="this.src='atleticcomp.oficial/2897743533671972296_2897743529519468047.jpg'"
-            alt="Bike Indoor Spinning"
-            class="w-full h-full object-cover hover:scale-105 transition duration-500"
-          />
+                <!-- Botão Hamburger Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden p-3 rounded-xl bg-night/80 border border-white/10 text-white hover:border-energy/60 transition-colors cursor-pointer">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
         </div>
-        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-          <div>
-            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Alta Queima Calórica</span>
-            <h3 class="text-xl font-extrabold text-white mt-1">Bike Indoor / Spinning</h3>
-            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
-              Aulas energéticas de spinning para resistência cardiovascular, superação e muita disposição.
-            </p>
-          </div>
-          <a href="https://wa.me/5519988475441?text=Quero%20agendar%20uma%20aula%20de%20Bike%20Indoor%20/%20Spinning!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-orange hover:underline">
-            Reservar bike →
-          </a>
+    </header>
+
+    <!-- Gaveta Mobile (Full-Screen Drawer) -->
+    <div id="mobile-drawer" class="fixed inset-0 z-[60] bg-obsidian/98 backdrop-blur-2xl hidden flex-col justify-between p-6 sm:p-10 transition-opacity duration-300 opacity-0">
+        <!-- Glow de fundo no drawer -->
+        <div class="absolute top-0 right-0 w-72 h-72 bg-electric/30 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="flex items-center justify-between relative z-10">
+            <div class="flex items-center">
+                <img src="atleticcomp.oficial/perfil_avatar.jpg" alt="Academia Atletic Comp" class="w-40 h-auto object-contain">
+            </div>
+            <button id="close-drawer-btn" aria-label="Fechar menu" class="p-3 rounded-xl bg-night border border-white/10 text-white hover:text-energy transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
         </div>
-      </div>
+
+        <nav class="flex flex-col gap-5 relative z-10 my-auto">
+            <a href="#manifesto" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">A Academia</a>
+            <a href="#modalidades" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">Modalidades</a>
+            <a href="#comunidade" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">Comunidade</a>
+            <a href="#planos" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">Planos</a>
+            <a href="#horarios" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">Horários</a>
+            <a href="#contato" class="mobile-link font-display font-extrabold text-3xl uppercase tracking-tight text-white hover:text-energy transition-colors">Contato</a>
+        </nav>
+
+        <div class="relative z-10 flex flex-col gap-4">
+            <button onclick="closeMobileDrawer(); openBookingModal('Aula Experimental');" class="w-full py-4 rounded-xl bg-energy hover:bg-gold text-obsidian font-display font-black uppercase tracking-wider text-sm flex items-center justify-center gap-2 shadow-glow-yellow cursor-pointer">
+                <span>Agendar Aula Gratuita</span>
+                <i data-lucide="zap" class="w-4 h-4 fill-obsidian"></i>
+            </button>
+            <p class="text-center text-xs text-lavender">Movimento, saúde e bem-estar para todas as idades</p>
+        </div>
     </div>
-  </section>
 
-  <!-- Galeria de Vídeos & Estrutura Real -->
-  <section id="estrutura" class="py-20 bg-[#080d18] border-y border-slate-800/80 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-12">
-        <div>
-          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-orange">Por Dentro da Academia</span>
-          <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">Aulas, Eventos & Estrutura Real</h2>
-        </div>
-        <div class="flex gap-2" id="filter-tabs">
-          <button onclick="filterGallery('all')" class="filter-btn px-4 py-2 rounded-xl bg-brand-cyan text-slate-950 text-xs font-extrabold cursor-pointer">Tudo</button>
-          <button onclick="filterGallery('video')" class="filter-btn px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Vídeos em Ação</button>
-          <button onclick="filterGallery('foto')" class="filter-btn px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Fotos do Espaço</button>
-        </div>
-      </div>
+    <main class="relative z-10">
+        <!-- =========================================================
+             3.2 HERO SECTION — LAYOUT EDITORIAL ASSIMÉTRICO + CARDS FLUTUANTES
+        ========================================================= -->
+        <section id="inicio" class="relative min-h-[88vh] flex flex-col justify-center overflow-hidden pt-24 sm:pt-28 pb-12 px-4 sm:px-6 lg:px-10">
+<div id="hero-bg" class="absolute inset-0 z-0"><img id="hero-slide-img" src="atleticcomp.oficial/google_maps/maps_001.jpg" alt="Estrutura da Academia Atletic Comp" class="w-full h-full object-cover opacity-60"><div class="absolute inset-0 bg-gradient-to-r from-[#061326]/90 via-[#081A31]/65 to-transparent"></div><div class="absolute inset-0 bg-gradient-to-t from-[#061326]/90 via-transparent to-[#061326]/30"></div></div>
+<div class="absolute top-1/4 -left-24 w-96 h-96 bg-electric/25 rounded-full blur-[140px] pointer-events-none z-0"></div>
+<div class="relative z-10 max-w-7xl mx-auto w-full grid lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 reveal"><div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-electric/20 border border-electric/40 text-white text-xs font-bold uppercase tracking-widest mb-6"><span class="w-2 h-2 rounded-full bg-energy"></span> São José do Rio Pardo • Av. Santos Dumont, 444</div>
+<h1 class="font-display font-black uppercase text-4xl sm:text-5xl lg:text-7xl leading-[1.05] mb-6">MAIS MOVIMENTO.<br><span class="text-energy italic">MAIS VIDA.</span></h1>
+<p class="text-lavender text-base sm:text-lg max-w-2xl leading-relaxed mb-8">Musculação, natação, hidroginástica, bike indoor e aulas para diferentes objetivos e idades. Encontre sua modalidade e venha conhecer a Atletic Comp.</p>
+<div class="flex flex-wrap gap-3"><button onclick="openBookingModal('Aula Experimental')" class="btn-energy px-7 py-4 rounded-xl bg-energy text-obsidian font-display font-black uppercase text-sm tracking-wider">Agendar aula experimental</button><a href="#modalidades" class="px-7 py-4 rounded-xl bg-white/10 border border-white/20 text-white font-bold text-sm hover:bg-white/15 transition">Conhecer modalidades</a></div>
+<div class="flex flex-wrap gap-8 mt-10 pt-6 border-t border-white/15"><div><strong class="block font-display text-3xl text-white">4,7 ★</strong><span class="text-xs text-lavender">75 avaliações no Google</span></div><div><strong class="block font-display text-3xl text-white">1.465</strong><span class="text-xs text-lavender">seguidores no Instagram</span></div><div><strong class="block font-display text-3xl text-white">6+</strong><span class="text-xs text-lavender">modalidades e atividades</span></div></div></div>
+<div class="lg:col-span-5 reveal delay-100"><div class="glass-card rounded-3xl p-4 sm:p-5"><img src="atleticcomp.oficial/2877153968897285372.webp" alt="Atleta formada na natação da Atletic Comp" class="w-full h-64 sm:h-80 object-cover rounded-2xl"><div class="p-3"><span class="text-energy text-xs font-bold uppercase tracking-widest">Do bebê à melhor idade</span><h2 class="font-display font-black text-2xl mt-2">Uma academia para cada fase da vida.</h2><p class="text-sm text-lavender mt-2">Av. Santos Dumont, 444 • Jardim Aeroporto</p><a href="#contato" class="inline-flex mt-4 text-energy text-sm font-bold">Como chegar →</a></div></div></div>
+</div></section>
 
-      <div id="media-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Vídeo 1 -->
-        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <video src="atleticcomp.oficial/3789626769822063634_3789625320572613495.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-cyan uppercase">Vídeo • Natação</span>
-            <p class="text-sm text-slate-300 mt-1">Festival Interno de Natação da Academia Atletic Comp.</p>
-          </div>
-        </div>
+        <!-- =========================================================
+             3.4 MANIFESTO — "NÃO É APENAS SOBRE ESTÉTICA"
+        ========================================================= -->
+        <section id="manifesto" class="relative py-16 px-4 sm:px-6 lg:px-10"><div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center"><div class="reveal"><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-8 h-[2px] bg-energy"></span><span>Nosso propósito</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl leading-tight mb-6">SAÚDE, MOVIMENTO E <span class="text-energy italic">CONQUISTAS.</span></h2><p class="text-lavender leading-relaxed mb-5">Na Atletic Comp, cada pessoa tem seu próprio ritmo e objetivo. Da primeira experiência na água à evolução na musculação, a proposta é oferecer atividades para diferentes fases da vida.</p><p class="text-lavender leading-relaxed mb-8">A natação faz parte da história da academia e acompanha alunos desde os primeiros contatos com a água até conquistas em competições. Aqui, cada evolução merece ser celebrada.</p><div class="grid sm:grid-cols-2 gap-4"><div class="glass-card rounded-2xl p-5"><h3 class="font-display font-bold text-white text-lg mb-2">Para todas as idades</h3><p class="text-sm text-lavender">Atividades que acolhem diferentes fases e objetivos.</p></div><div class="glass-card rounded-2xl p-5"><h3 class="font-display font-bold text-white text-lg mb-2">Energia em grupo</h3><p class="text-sm text-lavender">Aulas coletivas, convivência e motivação para continuar.</p></div></div></div><div class="reveal delay-100"><img src="atleticcomp.oficial/2877153968897285372.webp" alt="História de aluno da natação Atletic Comp" class="w-full h-[420px] object-cover rounded-3xl border border-white/10 shadow-glow-purple"></div></div></section>
 
-        <!-- Vídeo 2 -->
-        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <video src="atleticcomp.oficial/3578134142764077420_3578133029981629147.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-orange uppercase">Vídeo • Hidroginástica</span>
-            <p class="text-sm text-slate-300 mt-1">Energia total nas aulas especiais da turma da noite.</p>
-          </div>
-        </div>
+        <!-- =========================================================
+             3.5 MODALIDADES & EXPERIÊNCIAS (BENTO GRID INTERATIVO)
+        ========================================================= -->
+        <section id="modalidades" class="relative py-16 px-4 sm:px-6 lg:px-10"><div class="absolute top-10 right-0 w-96 h-96 bg-electric/25 rounded-full blur-[150px] pointer-events-none"></div><div class="max-w-7xl mx-auto relative z-10"><div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal"><div><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-8 h-[2px] bg-energy"></span><span>Modalidades & experiências</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl">ESCOLHA SEU <span class="text-energy italic">MOVIMENTO</span></h2></div><p class="text-lavender max-w-md text-sm sm:text-base">Atividades para diferentes objetivos e idades. Consulte a equipe sobre turmas, horários e disponibilidade.</p></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/google_maps/maps_003.jpg" alt="Espaço de musculação Atletic Comp" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Força & hipertrofia</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Musculação</h3><p class="text-sm text-lavender leading-relaxed mb-5">Treinamento de força para desenvolver condicionamento e trabalhar seus objetivos com acompanhamento da equipe.</p><button onclick="openBookingModal('Musculação')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article><article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/2877153968897285372.webp" alt="Natação Atletic Comp" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Bebês, infantil & adulto</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Natação</h3><p class="text-sm text-lavender leading-relaxed mb-5">Aprendizado, adaptação ao meio aquático e aperfeiçoamento para diferentes idades.</p><button onclick="openBookingModal('Natação')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article><article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/3578135880329919334_3578135860541271898.jpg" alt="Turma de hidroginástica" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Saúde & bem-estar</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Hidroginástica</h3><p class="text-sm text-lavender leading-relaxed mb-5">Aulas em grupo com movimento, integração e atividades na água.</p><button onclick="openBookingModal('Hidroginástica')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article><article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/google_maps/maps_006.jpg" alt="Bike indoor Atletic Comp" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Resistência & energia</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Bike Indoor / Spinning</h3><p class="text-sm text-lavender leading-relaxed mb-5">Aulas de bike indoor para trabalhar o condicionamento e manter a motivação em grupo.</p><button onclick="openBookingModal('Bike Indoor / Spinning')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article><article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/google_maps/maps_007.jpg" alt="Atividades e ginástica na Atletic Comp" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Movimento & mobilidade</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Ginástica</h3><p class="text-sm text-lavender leading-relaxed mb-5">Atividades de ginástica para movimentar o corpo e complementar a rotina de treino.</p><button onclick="openBookingModal('Ginástica')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article><article class="group relative h-[380px] rounded-3xl overflow-hidden border border-white/10 hover:border-energy/60 transition-all duration-500 reveal"><img src="atleticcomp.oficial/google_maps/maps_008.jpg" alt="Aulas coletivas Atletic Comp" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div><div class="absolute inset-0 p-6 sm:p-7 flex flex-col justify-between"><span class="px-3 py-1 rounded-full text-[11px] font-display font-bold uppercase bg-royal/80 border border-electric/50 w-fit">Dança & diversão</span><div><h3 class="font-display font-black uppercase text-2xl text-white mb-2">Fit Dance</h3><p class="text-sm text-lavender leading-relaxed mb-5">Aulas com música e coreografias para unir movimento, ritmo e diversão.</p><button onclick="openBookingModal('Fit Dance')" class="px-4 py-2.5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase">Consultar modalidade</button></div></div></article>
+</div></div></section>
 
-        <!-- Vídeo 3 -->
-        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <video src="atleticcomp.oficial/3022307436175275418_3022307361330313848.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-cyan uppercase">Vídeo • Conveniência</span>
-            <p class="text-sm text-slate-300 mt-1">Bar da Atletic Comp aberto desde as 6h da manhã.</p>
-          </div>
-        </div>
+        <!-- =========================================================
+             ESTRUTURA DA BODY ACTION — FOTOS REAIS DA ACADEMIA
+        ========================================================= -->
+        <section id="estrutura" class="relative py-16 px-4 sm:px-6 lg:px-10"><div class="max-w-7xl mx-auto"><div class="text-center max-w-3xl mx-auto mb-8 reveal"><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-8 h-[2px] bg-energy"></span><span>Conheça de perto</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl">NOSSA <span class="text-energy italic">ESTRUTURA</span></h2><p class="text-lavender mt-3">Um pouco dos espaços e ambientes da Academia Atletic Comp.</p></div><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal"><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_001.jpg" alt="Estrutura Atletic Comp 1" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_002.jpg" alt="Estrutura Atletic Comp 2" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_003.jpg" alt="Estrutura Atletic Comp 3" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_004.jpg" alt="Estrutura Atletic Comp 4" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_005.jpg" alt="Estrutura Atletic Comp 5" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_006.jpg" alt="Estrutura Atletic Comp 6" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_007.jpg" alt="Estrutura Atletic Comp 7" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div><div class="rounded-2xl overflow-hidden border border-white/10 h-44 sm:h-56"><img src="atleticcomp.oficial/google_maps/maps_008.jpg" alt="Estrutura Atletic Comp 8" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"></div></div></div></section>
 
-        <!-- Foto 1 -->
-        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <img src="atleticcomp.oficial/google_maps/maps_007.jpg" alt="Estrutura interna" class="w-full aspect-video object-cover" />
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-orange uppercase">Estrutura • Salão</span>
-            <p class="text-sm text-slate-300 mt-1">Aparelhos modernos e ambiente climatizado e organizado.</p>
-          </div>
+        <div id="site-photo-lightbox" class="fixed inset-0 z-[90] hidden items-center justify-center bg-black/95 p-3 sm:p-8" role="dialog" aria-modal="true" aria-label="Foto ampliada" onclick="if(event.target===this) closeSitePhoto()">
+            <button type="button" onclick="closeSitePhoto()" aria-label="Fechar foto" class="absolute top-4 right-4 z-10 w-11 h-11 rounded-full bg-white/15 text-white text-3xl leading-none hover:bg-white/25">&times;</button>
+            <img id="site-photo-lightbox-image" src="" alt="Foto ampliada" class="max-w-full max-h-[92vh] object-contain">
+            <video id="site-video-lightbox-player" class="hidden max-w-full max-h-[92vh] w-auto h-auto object-contain rounded-xl" controls autoplay muted loop playsinline></video>
         </div>
+        <script>
+            (function () {
+                const lightbox = document.getElementById('site-photo-lightbox');
+                const enlarged = document.getElementById('site-photo-lightbox-image');
+                const enlargedVideo = document.getElementById('site-video-lightbox-player');
+                if (!lightbox || !enlarged || !enlargedVideo) return;
 
-        <!-- Foto 2 -->
-        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <img src="atleticcomp.oficial/3789605600028975505_3789605578495365023.jpg" alt="Festival de Natação" class="w-full aspect-video object-cover" />
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-cyan uppercase">Comunidade</span>
-            <p class="text-sm text-slate-300 mt-1">Incentivo ao esporte em todas as fases da vida.</p>
-          </div>
+                // Mantém o botão Voltar do Android dentro do site enquanto o visualizador está aberto.
+                let lightboxHistoryOpen = false;
+                function registerLightboxHistory() {
+                    if (lightboxHistoryOpen) return;
+                    history.pushState({ ...(history.state || {}), bodyActionPhotoLightbox: true }, '', location.href);
+                    lightboxHistoryOpen = true;
+                }
+
+                // A foto pode estar coberta por um gradiente ou texto do card.
+                // Por isso o clique é tratado no ancestral que contém a imagem.
+                document.querySelectorAll('main img').forEach(function (photo) {
+                    photo.style.cursor = 'zoom-in';
+                    const card = photo.closest('figure') || photo.parentElement;
+                    if (card) card.style.cursor = 'zoom-in';
+                });
+
+                document.addEventListener('click', function (event) {
+                    if (!(event.target instanceof Element)) return;
+                    // Vídeos de Jump e Ritbox abrem em tamanho ampliado, sem acionar o lightbox de fotos.
+                    const videoCard = event.target.closest('[data-no-photo-lightbox="true"]');
+                    if (videoCard) {
+                        if (event.target.closest('button, a')) return;
+                        const cardVideo = videoCard.querySelector('video');
+                        if (!cardVideo) return;
+                        event.preventDefault();
+                        event.stopPropagation();
+                        const videoPath = cardVideo.getAttribute('src');
+                        if (!videoPath) return;
+                        const videoUrl = new URL(videoPath, document.baseURI).href;
+                        enlarged.src = '';
+                        enlarged.classList.add('hidden');
+                        enlargedVideo.pause();
+                        enlargedVideo.src = videoUrl;
+                        if (window.matchMedia('(max-width: 767px)').matches && (cardVideo.getAttribute('aria-label') || '').includes('Jump')) {
+                            enlargedVideo.poster = cardVideo.poster || '';
+                        }
+                        enlargedVideo.classList.remove('hidden');
+                        lightbox.classList.remove('hidden');
+                        lightbox.classList.add('flex');
+                        document.body.style.overflow = 'hidden';
+                        registerLightboxHistory();
+                        enlargedVideo.load();
+                        if (window.matchMedia('(max-width: 767px)').matches && (cardVideo.getAttribute('aria-label') || '').includes('Jump')) {
+                            // Inicia o carregamento imediatamente; o navegador começa a reproduzir assim que houver dados suficientes.
+                            enlargedVideo.play().catch(function () {});
+                        } else {
+                            enlargedVideo.addEventListener('loadedmetadata', function onVideoReady() {
+                                enlargedVideo.removeEventListener('loadedmetadata', onVideoReady);
+                                enlargedVideo.currentTime = cardVideo.currentTime || 0;
+                                enlargedVideo.play().catch(function () {});
+                            });
+                        }
+                        return; // Impede que o clique no vídeo continue até a busca de imagens (ex.: Musculação).
+                    }
+
+                    // Permite ampliar ao clicar na própria foto ou na camada visual sobre ela,
+                    // sem procurar imagens em seções inteiras ou em elementos distantes.
+                    if (event.target.closest('button, a')) return;
+                    const photo = event.target.closest('img') ||
+                        (event.target.closest('.group') && event.target.closest('.group').querySelector('img'));
+                    
+                    if (!photo || photo === enlarged || photo.closest('[data-studio-factory="true"]')) return;
+                    if (event.target.closest('button, a')) return;
+
+                    event.preventDefault();
+                    event.stopPropagation();
+                    enlargedVideo.pause();
+                    enlargedVideo.removeAttribute('src');
+                    enlargedVideo.load();
+                    enlargedVideo.classList.add('hidden');
+                    enlarged.src = photo.currentSrc || photo.src;
+                    enlarged.alt = photo.alt || 'Foto ampliada';
+                    enlarged.classList.remove('hidden');
+                    lightbox.classList.remove('hidden');
+                    lightbox.classList.add('flex');
+                    document.body.style.overflow = 'hidden';
+                    registerLightboxHistory();
+                }, true);
+
+                window.closeSitePhoto = function (fromPopState) {
+                    lightbox.classList.add('hidden');
+                    lightbox.classList.remove('flex');
+                    enlarged.src = '';
+                    enlargedVideo.pause();
+                    enlargedVideo.removeAttribute('src');
+                    enlargedVideo.load();
+                    enlargedVideo.classList.add('hidden');
+                    enlarged.classList.remove('hidden');
+                    document.body.style.overflow = '';
+                    if (lightboxHistoryOpen) {
+                        lightboxHistoryOpen = false;
+                        if (!fromPopState && history.state && history.state.bodyActionPhotoLightbox) {
+                            history.back();
+                        }
+                    }
+                };
+
+                window.addEventListener('popstate', function () {
+                    if (!lightbox.classList.contains('hidden')) {
+                        window.closeSitePhoto(true);
+                    } else {
+                        lightboxHistoryOpen = false;
+                    }
+                });
+
+                document.addEventListener('keydown', function (event) {
+                    if (event.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+                        window.closeSitePhoto();
+                    }
+                });
+            })();
+        </script>
+
+        <!-- =========================================================
+             3.6 EXPERIÊNCIA & COMUNIDADE BODY ACTION (GALERIA & PROVA SOCIAL)
+        ========================================================= -->
+        <section id="comunidade" class="relative py-16 px-4 sm:px-6 lg:px-10 bg-gradient-to-b from-transparent via-royal/20 to-transparent overflow-hidden"><div class="max-w-7xl mx-auto"><div class="text-center max-w-3xl mx-auto mb-8 reveal"><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-6 h-[2px] bg-energy"></span><span>Histórias e experiências</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl mb-4">MUITO ALÉM DO <span class="text-energy italic">TREINO</span></h2><p class="text-lavender text-sm sm:text-base">Registros de eventos, festivais e momentos que fazem parte da comunidade Atletic Comp.</p></div><div class="grid grid-cols-1 md:grid-cols-12 gap-5 mb-10 reveal"><div class="md:col-span-7 relative h-[320px] sm:h-[400px] rounded-3xl overflow-hidden border border-white/10"><img src="atleticcomp.oficial/3789626769822063634_3789626749915932699.jpg" alt="Festival interno de natação Atletic Comp" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div><div class="absolute bottom-6 left-6 right-6"><span class="inline-block px-3 py-1 rounded-full bg-energy text-obsidian font-display font-black text-[11px] uppercase mb-2">Festival interno</span><h3 class="font-display font-black uppercase text-2xl sm:text-3xl text-white">Conquistas na água</h3><p class="text-sm text-lavender mt-1">Celebração dos participantes e da evolução dos alunos da natação.</p></div></div><div class="md:col-span-5 grid grid-cols-1 gap-5"><div class="relative h-[190px] rounded-3xl overflow-hidden border border-white/10"><img src="atleticcomp.oficial/3578134142764077420_3578134128536886719.jpg" alt="Evento de hidroginástica" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div><div class="absolute bottom-5 left-5"><h3 class="font-display font-black uppercase text-lg text-white">Hidro em movimento</h3><p class="text-xs text-lavender mt-1">Momentos das turmas de hidroginástica.</p></div></div><div class="relative h-[190px] rounded-3xl overflow-hidden border border-white/10"><img src="atleticcomp.oficial/3578135880329919334_3578135860549541581.jpg" alt="Turma de hidroginástica da Atletic Comp" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div><div class="absolute bottom-5 left-5"><h3 class="font-display font-black uppercase text-lg text-white">Energia em grupo</h3><p class="text-xs text-lavender mt-1">Atividades e integração entre alunos.</p></div></div></div></div><div class="mb-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 reveal"><div><div class="flex items-center gap-2 text-energy mb-2"><i data-lucide="star" class="w-5 h-5 fill-energy"></i><span class="font-display font-black text-2xl text-white">4,7/5</span><span class="text-xs text-lavender">75 avaliações no Google</span></div><h3 class="font-display font-black uppercase text-2xl text-white">O que dizem os alunos</h3></div><a href="https://www.google.com/maps/place/Academia+Atletic+Comp/@-21.6116704,-46.8902625,17z/" target="_blank" rel="noopener" class="text-energy text-sm font-bold">Ver avaliações no Google →</a></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 reveal"><div class="glass-card rounded-2xl p-5"><div class="text-energy mb-3">★★★★★</div><p class="text-sm text-lavender mb-4">“Os professores são excelentes, muito atenciosos.”</p><strong class="text-white text-sm">Liliane Oliveira do Nascimento</strong><p class="text-xs text-lavender mt-1">Avaliação no Google</p></div><div class="glass-card rounded-2xl p-5"><div class="text-energy mb-3">★★★★★</div><p class="text-sm text-lavender mb-4">“Já faz 3 anos que faço hidroginástica. Amo demais. Todos são maravilhosos.”</p><strong class="text-white text-sm">Cida Soares</strong><p class="text-xs text-lavender mt-1">Avaliação no Google</p></div><div class="glass-card rounded-2xl p-5"><div class="text-energy mb-3">★★★★★</div><p class="text-sm text-lavender mb-4">“Academia acessível. Atendimento e profissionais ótimos. Vale a pena conhecer.”</p><strong class="text-white text-sm">Elisete Locatelli</strong><p class="text-xs text-lavender mt-1">Avaliação no Google</p></div><div class="glass-card rounded-2xl p-5"><div class="text-energy mb-3">★★★★★</div><p class="text-sm text-lavender mb-4">“Amo as aulas de spinning com a Marô de Pauli!!!”</p><strong class="text-white text-sm">Fernanda Santos</strong><p class="text-xs text-lavender mt-1">Avaliação no Google</p></div></div><p class="text-center text-xs text-lavender mt-4">Trechos de avaliações públicas do Google. As opiniões pertencem aos respectivos autores.</p></div></section>
+
+        <!-- =========================================================
+             3.7 PLANOS & MATRÍCULA
+        ========================================================= -->
+        <section id="planos" data-no-photo-lightbox="true" class="relative py-16 px-4 sm:px-6 lg:px-10 overflow-hidden"><div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-electric/20 rounded-full blur-[160px] pointer-events-none"></div><div class="max-w-7xl mx-auto relative"><div class="text-center max-w-2xl mx-auto mb-8 reveal"><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-6 h-[2px] bg-energy"></span><span>Planos & matrícula</span><span class="w-6 h-[2px] bg-energy"></span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl mb-4">ENCONTRE O PLANO <span class="text-energy italic">IDEAL</span></h2><p class="text-lavender text-sm sm:text-base">Consulte a equipe para conhecer valores, condições e modalidades incluídas em cada plano.</p></div><div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch reveal"><div class="glass-card rounded-3xl p-8 flex flex-col justify-between"><div><span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-lavender">Flexibilidade</span><h3 class="font-display font-black uppercase text-2xl text-white mt-2">Plano Mensal</h3><p class="text-sm text-lavender mt-2">Para quem deseja conhecer a rotina e começar a treinar.</p><div class="my-8 py-6 border-y border-white/10"><span class="font-display font-black text-2xl text-white">Consulte valores</span></div><p class="text-sm text-lavender">Converse com a equipe sobre acesso, condições e disponibilidade.</p></div><button onclick="openBookingModal('Plano Mensal')" class="mt-8 w-full py-4 rounded-xl bg-white/10 border border-white/15 text-white font-display font-bold uppercase text-xs">Consultar plano</button></div><div class="plan-featured rounded-3xl p-8 sm:p-9 shadow-glow-purple flex flex-col justify-between"><div class="inline-block self-start px-4 py-1.5 rounded-full bg-energy text-obsidian font-display font-black uppercase text-[11px] tracking-widest mb-4">Destaque</div><div><span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-energy">Continuidade</span><h3 class="font-display font-black uppercase text-3xl text-white mt-2">Plano Anual</h3><p class="text-sm text-lavender mt-2">Para quem busca manter uma rotina de atividade física ao longo do ano.</p><div class="my-8 py-6 border-y border-white/15"><span class="font-display font-black text-3xl text-energy">Consulte valores</span></div><p class="text-sm text-white">Consulte as condições diretamente com a academia.</p></div><button onclick="openBookingModal('Plano Anual')" class="mt-8 w-full py-4 rounded-xl bg-energy text-obsidian font-display font-black uppercase text-xs">Consultar plano</button></div><div class="glass-card rounded-3xl p-8 flex flex-col justify-between"><div><span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-lavender">Equilíbrio</span><h3 class="font-display font-black uppercase text-2xl text-white mt-2">Plano Semestral</h3><p class="text-sm text-lavender mt-2">Um período para construir consistência e acompanhar sua evolução.</p><div class="my-8 py-6 border-y border-white/10"><span class="font-display font-black text-2xl text-white">Consulte valores</span></div><p class="text-sm text-lavender">Consulte modalidades e condições disponíveis.</p></div><button onclick="openBookingModal('Plano Semestral')" class="mt-8 w-full py-4 rounded-xl bg-white/10 border border-white/15 text-white font-display font-bold uppercase text-xs">Consultar plano</button></div></div></div></section>
+
+        <!-- =========================================================
+             3.8 GRADE DE HORÁRIOS INTERATIVA (RF03)
+        ========================================================= -->
+        <section id="horarios" class="relative py-16 px-4 sm:px-6 lg:px-10 bg-royal/20 backdrop-blur-sm border-y border-white/10"><div class="max-w-7xl mx-auto"><div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 reveal"><div><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-8 h-[2px] bg-energy"></span><span>Turmas e funcionamento</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl lg:text-5xl">HORÁRIOS E <span class="text-energy italic">TURMAS</span></h2></div><p class="text-lavender max-w-md text-sm">Os horários das aulas variam conforme modalidade e turma. Consulte a equipe para confirmar disponibilidade.</p></div><div class="flex flex-wrap gap-2 mb-5" role="tablist" aria-label="Filtrar modalidades"><button onclick="filterSchedule('Todas')" data-filter="Todas" class="schedule-filter-btn active px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-energy text-obsidian">Todas</button><button onclick="filterSchedule('Natação')" data-filter="Natação" class="schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-white/5 text-lavender border border-white/10">Natação</button><button onclick="filterSchedule('Hidroginástica')" data-filter="Hidroginástica" class="schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-white/5 text-lavender border border-white/10">Hidroginástica</button><button onclick="filterSchedule('Bike Indoor')" data-filter="Bike Indoor" class="schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-white/5 text-lavender border border-white/10">Bike Indoor</button><button onclick="filterSchedule('Ginástica')" data-filter="Ginástica" class="schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-white/5 text-lavender border border-white/10">Ginástica</button><button onclick="filterSchedule('Fit Dance')" data-filter="Fit Dance" class="schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase bg-white/5 text-lavender border border-white/10">Fit Dance</button></div><div id="schedule-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 reveal"></div><p class="text-center text-xs text-lavender mt-5">Para informações sobre horários de musculação, natação e aulas coletivas, fale diretamente com a equipe.</p></div></section>
+
+        <!-- =========================================================
+             LOCALIZAÇÃO & CONTATO
+        ========================================================= -->
+        <section id="contato" class="relative py-16 px-4 sm:px-6 lg:px-10"><div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch"><div class="lg:col-span-5 glass-card rounded-3xl p-8 sm:p-10 flex flex-col justify-between reveal"><div><div class="inline-flex items-center gap-2 text-energy font-display font-bold text-xs uppercase tracking-[0.25em] mb-3"><span class="w-8 h-[2px] bg-energy"></span><span>Onde estamos</span></div><h2 class="font-display font-black uppercase text-3xl sm:text-4xl mb-6">VENHA NOS <span class="text-energy italic">VISITAR</span></h2><div class="space-y-6"><div class="flex items-start gap-4"><div class="w-11 h-11 rounded-xl bg-royal/60 border border-electric/40 flex items-center justify-center shrink-0"><i data-lucide="map-pin" class="w-5 h-5 text-energy"></i></div><div><h3 class="font-display font-bold text-sm uppercase text-white">Endereço</h3><p class="text-sm text-lavender mt-1">Av. Santos Dumont, 444 – Jardim Aeroporto<br>São José do Rio Pardo – SP, 13720-000</p></div></div><div class="flex items-start gap-4"><div class="w-11 h-11 rounded-xl bg-royal/60 border border-electric/40 flex items-center justify-center shrink-0"><i data-lucide="clock" class="w-5 h-5 text-energy"></i></div><div><h3 class="font-display font-bold text-sm uppercase text-white">Funcionamento</h3><p class="text-sm text-lavender mt-1">Segunda: <strong class="text-white">05h30–12h e 13h–21h30</strong><br>Terça a sexta: <strong class="text-white">05h30–00h</strong><br>Sábado: <strong class="text-white">08h–00h</strong><br>Domingo: <strong class="text-white">Fechado</strong></p></div></div><div class="flex items-start gap-4"><div class="w-11 h-11 rounded-xl bg-royal/60 border border-electric/40 flex items-center justify-center shrink-0"><i data-lucide="phone" class="w-5 h-5 text-energy"></i></div><div><h3 class="font-display font-bold text-sm uppercase text-white">Atendimento</h3><p class="text-sm text-lavender mt-1">WhatsApp: (19) 98847-5441<br>Telefone: (19) 3681-6399<br>Instagram: @atleticcomp.oficial</p></div></div></div></div><div class="flex flex-wrap gap-3 mt-8 pt-6 border-t border-white/10"><a href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20a%20Academia%20Atletic%20Comp." target="_blank" rel="noopener" class="flex-1 py-3.5 px-5 rounded-xl bg-energy text-obsidian font-display font-extrabold text-xs uppercase tracking-wider flex items-center justify-center">WhatsApp</a><a href="https://www.instagram.com/atleticcomp.oficial/" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 px-5 rounded-xl bg-white/5 border border-white/15 text-white font-display font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2"><i data-lucide="instagram" class="w-4 h-4 text-magenta"></i><span>Instagram</span></a></div></div><div class="lg:col-span-7 relative min-h-[380px] rounded-3xl overflow-hidden border border-white/10 glass-card reveal delay-100"><iframe title="Localização da Academia Atletic Comp no Google Maps" src="https://www.google.com/maps?q=-21.6116704,-46.8902625&z=17&output=embed" class="absolute inset-0 w-full h-full" style="border:0;min-height:380px" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
+
+        <!-- =========================================================
+             3.9 CTA FINAL CINEMATOGRÁFICO
+        ========================================================= -->
+        <section class="relative py-6 px-4 sm:px-6 lg:px-10">
+            <div class="max-w-7xl mx-auto relative rounded-[2rem] overflow-hidden border border-electric/40 p-8 sm:p-10 text-center shadow-glow-purple reveal">
+                <!-- Background Dramático -->
+                <div class="absolute inset-0 bg-gradient-to-br from-royal via-night to-obsidian z-0"></div>
+                <div class="absolute -top-24 -right-24 w-80 h-80 bg-magenta/35 rounded-full blur-[120px] pointer-events-none"></div>
+                <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-electric/40 rounded-full blur-[120px] pointer-events-none"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-energy font-display font-bold text-xs uppercase tracking-[0.2em] mb-6">
+                        Comece Hoje Mesmo
+                    </span>
+                    <h2 class="font-display font-black uppercase text-3xl sm:text-5xl lg:text-6xl leading-[1.05] mb-6">
+                        O PRIMEIRO PASSO DEFINE A SUA <span class="text-energy italic">PRÓXIMA VERSÃO.</span>
+                    </h2>
+                    <p class="text-lavender text-base sm:text-lg mb-9 max-w-xl mx-auto">
+                        Agende sua aula experimental gratuita e descubra por que há para todas as idades transformamos vidas com força, movimento e energia.
+                    </p>
+                    <button onclick="openBookingModal('Falar no WhatsApp - CTA Final')" class="inline-flex items-center justify-center gap-3 px-9 py-4.5 py-4 rounded-xl bg-energy hover:bg-gold text-obsidian font-display font-black uppercase tracking-wider text-sm btn-energy shadow-glow-yellow cursor-pointer">
+                        <svg viewBox="0 0 448 512" class="w-5 h-5" aria-hidden="true" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 254c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.3 27.2 105.4 27.2h.1c122.4 0 222-99.5 222-222 0-59.3-23.1-115.1-65-157zM223.9 438.7c-32.9 0-65.2-8.8-93.3-25.5l-6.7-4-70.3 18.5 18.8-68.5-4.4-7C49.5 322.4 40 288.6 40 254 40 152.5 122.5 70 224 70c49.2 0 95.4 19.2 130.2 54 34.8 34.8 54 81.1 53.9 130.2 0 101.6-82.5 184.5-184.2 184.5zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.5 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/></svg>
+                        <span>Falar no WhatsApp Agora</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER MINIMALISTA
+    ========================================================= -->
+    <footer class="relative z-10 border-t border-white/10 bg-[#081A31]/80 backdrop-blur-md py-6 px-4 sm:px-6 lg:px-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <img src="atleticcomp.oficial/perfil_avatar.jpg" alt="Academia Atletic Comp" class="w-40 h-auto object-contain">
+                <p class="text-xs text-lavender">Uma nova academia, a mesma essência.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-lavender font-medium">
+                <a href="#manifesto" class="hover:text-energy transition-colors">A Academia</a>
+                <a href="#modalidades" class="hover:text-energy transition-colors">Modalidades</a>
+                <a href="#planos" class="hover:text-energy transition-colors">Planos</a>
+                <a href="#horarios" class="hover:text-energy transition-colors">Horários</a>
+                <a href="#contato" class="hover:text-energy transition-colors">Contato</a>
+            </div>
+
+            <p class="text-xs text-lavender/70 text-center md:text-right">
+                © <span id="current-year">2026</span> Academia Atletic Comp.<br class="sm:hidden"> Todos os direitos reservados.
+            </p>
         </div>
+    </footer>
 
-        <!-- Foto 3 -->
-        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
-          <img src="atleticcomp.oficial/google_maps/maps_008.jpg" alt="Piscina e estrutura" class="w-full aspect-video object-cover" />
-          <div class="p-4">
-            <span class="text-[11px] font-bold text-brand-orange uppercase">Ambiente</span>
-            <p class="text-sm text-slate-300 mt-1">Espaço completo na Av. Santos Dumont, 444.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Diferencial: Bar da Atletic Comp -->
-  <section id="bar" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
-    <div class="rounded-3xl bg-gradient-to-br from-brand-card to-[#111b30] border border-slate-800 p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-7 space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orange text-xs font-extrabold uppercase">
-          Comodidade Pré e Pós-Treino
+    <!-- =========================================================
+         RF02 — BOTÃO FLUTUANTE DE WHATSAPP
+    ========================================================= -->
+    <button onclick="openBookingModal('Atendimento Rápido WhatsApp')" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-2xl bg-energy hover:bg-gold text-obsidian shadow-glow-yellow flex items-center justify-center hover:scale-110 transition-transform cursor-pointer group">
+        <svg viewBox="0 0 448 512" class="w-7 h-7 fill-current" aria-hidden="true" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 254c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.3 27.2 105.4 27.2h.1c122.4 0 222-99.5 222-222 0-59.3-23.1-115.1-65-157zM223.9 438.7c-32.9 0-65.2-8.8-93.3-25.5l-6.7-4-70.3 18.5 18.8-68.5-4.4-7C49.5 322.4 40 288.6 40 254 40 152.5 122.5 70 224 70c49.2 0 95.4 19.2 130.2 54 34.8 34.8 54 81.1 53.9 130.2 0 101.6-82.5 184.5-184.2 184.5zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.5 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/></svg>
+        <span class="absolute right-16 bg-night border border-white/15 text-white text-xs font-semibold px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none shadow-lg">
+            Agendar Aula Grátis
         </span>
-        <h2 class="text-3xl sm:text-4xl font-black text-white">Bar da Atletic Comp</h2>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-          Treinou cedo ou saiu direto para o trabalho? Nosso bar funciona a partir das <strong>06:00 da manhã</strong> com sucos naturais, café fresquinho, salgados, salada de frutas e ponto de venda oficial dos brownies artesanais <strong>Dois Amores</strong>.
-        </p>
-        <div class="flex flex-wrap gap-3 text-xs font-bold text-slate-200">
-          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">☕ Café & Sucos Naturais</span>
-          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">🍓 Salada de Frutas</span>
-          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">🍫 Brownies Dois Amores</span>
+    </button>
+
+    <!-- =========================================================
+         RF01 — MODAL INTERATIVO DE AGENDAMENTO (SEM ALERT)
+    ========================================================= -->
+    <div id="booking-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-obsidian/85 backdrop-blur-xl transition-opacity duration-300 opacity-0" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="relative w-full max-w-md glass-card rounded-3xl p-7 sm:p-8 border-electric/50 shadow-glow-purple transform transition-transform duration-300 scale-95" id="booking-modal-card">
+            <!-- Botão Fechar -->
+            <button onclick="closeBookingModal()" aria-label="Fechar modal" class="absolute top-5 right-5 p-2 rounded-xl bg-white/5 hover:bg-white/15 text-lavender hover:text-white transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Cabeçalho do Modal -->
+            <div class="mb-6">
+                <span class="inline-block px-3 py-1 rounded-full bg-energy/15 border border-energy/40 text-energy font-display font-bold text-[10px] uppercase tracking-widest mb-3">
+                    Aula Experimental Gratuita
+                </span>
+                <h3 id="modal-title" class="font-display font-black uppercase text-2xl text-white">
+                    RESERVE SUA <span class="text-energy italic">EXPERIÊNCIA</span>
+                </h3>
+                <p class="text-xs text-lavender mt-1.5">
+                    Preencha seus dados abaixo e já iniciaremos seu atendimento personalizado no WhatsApp.
+                </p>
+            </div>
+
+            <!-- Formulário -->
+            <form id="booking-form" class="space-y-4">
+                <div>
+                    <label for="lead-name" class="block text-xs font-semibold uppercase tracking-wider text-lavender mb-1.5">Seu Nome</label>
+                    <input type="text" id="lead-name" required placeholder="Ex.: Maria Clara" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-energy focus:outline-none text-sm text-white placeholder-lavender/40 transition-colors">
+                </div>
+
+                <div>
+                    <label for="lead-phone" class="block text-xs font-semibold uppercase tracking-wider text-lavender mb-1.5">Seu WhatsApp</label>
+                    <input type="tel" id="lead-phone" required placeholder="(19) 99999-9999" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/15 focus:border-energy focus:outline-none text-sm text-white placeholder-lavender/40 transition-colors">
+                </div>
+
+                <div>
+                    <label for="lead-modality" class="block text-xs font-semibold uppercase tracking-wider text-lavender mb-1.5">Interesse / Modalidade</label>
+                    <select id="lead-modality" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/95 border border-white/15 focus:border-energy focus:outline-none text-sm text-white transition-colors"><option value="Aula Experimental">Aula Experimental</option><option>Musculação</option><option>Natação</option><option>Hidroginástica</option><option>Bike Indoor / Spinning</option><option>Ginástica</option><option>Fit Dance</option><option>Plano Mensal</option><option>Plano Semestral</option><option>Plano Anual</option></select>
+                </div>
+
+                <!-- Mensagem de feedback inline -->
+                <div id="booking-feedback" class="hidden p-3.5 rounded-xl bg-energy/15 border border-energy/40 text-xs text-energy font-medium"></div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-energy hover:bg-gold text-obsidian font-display font-black uppercase tracking-wider text-sm flex items-center justify-center gap-2 btn-energy shadow-glow-yellow cursor-pointer mt-2">
+                    <svg viewBox="0 0 448 512" class="w-4 h-4" aria-hidden="true" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 101.5 32 1.9 131.5 1.9 254c0 39.1 10.2 77.3 29.6 111L0 480l118.4-31.1c32.6 17.8 69.3 27.2 105.4 27.2h.1c122.4 0 222-99.5 222-222 0-59.3-23.1-115.1-65-157zM223.9 438.7c-32.9 0-65.2-8.8-93.3-25.5l-6.7-4-70.3 18.5 18.8-68.5-4.4-7C49.5 322.4 40 288.6 40 254 40 152.5 122.5 70 224 70c49.2 0 95.4 19.2 130.2 54 34.8 34.8 54 81.1 53.9 130.2 0 101.6-82.5 184.5-184.2 184.5zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.5 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.7z"/></svg>
+                    <span>Confirmar no WhatsApp</span>
+                </button>
+            </form>
         </div>
-      </div>
-      <div class="lg:col-span-5">
-        <img
-          src="atleticcomp.oficial/3946312719344673438.jpg"
-          onerror="this.src='atleticcomp.oficial/3022307436175275418_3022307430059903222.webp'"
-          alt="Bar Atletic Comp"
-          class="w-full rounded-2xl object-cover aspect-[4/3] border border-slate-700 shadow-xl"
-        />
-      </div>
     </div>
-  </section>
 
-  <!-- Avaliações Reais do Google Maps -->
-  <section id="avaliacoes" class="py-20 bg-[#080d18] border-y border-slate-800/80 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-300 text-xs font-extrabold">
-          ★★★★★ NOTA 4,7 DE 5 NO GOOGLE MAPS
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-black text-white">Quem Treina Aqui Recomenda</h2>
-        <p class="text-sm text-slate-400">Depoimentos reais verificados no perfil oficial da Academia Atletic Comp no Google.</p>
-      </div>
+    <!-- =========================================================
+         JAVASCRIPT — INTERATIVIDADE, ANIMAÇÕES & FILTROS
+    ========================================================= -->
+    <script>
+        // Número de WhatsApp da Atletic Comp (editável pelo Studio Factory)
+        let WHATSAPP_NUMBER = '5519988475441';
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Academia top, muito boa. Os equipamentos são bem conservados e higienizados. Eu hiper recomendo essa academia para você que está parado."</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Leonardo Teixeira • Aluno Google</p>
-        </div>
+        // Dados da Grade de Horários (RF03)
+        const scheduleData = [
+ { modality: 'Natação', days: 'Turmas por idade', time: 'Horários sob consulta', intensity: 'Consulte a equipe', color: 'electric' },
+ { modality: 'Hidroginástica', days: 'Turmas por período', time: 'Horários sob consulta', intensity: 'Consulte a equipe', color: 'magenta' },
+ { modality: 'Bike Indoor', days: 'Aulas coletivas', time: 'Horários sob consulta', intensity: 'Consulte a equipe', color: 'energy' },
+ { modality: 'Ginástica', days: 'Aulas coletivas', time: 'Horários sob consulta', intensity: 'Consulte a equipe', color: 'electric' },
+ { modality: 'Fit Dance', days: 'Aulas coletivas', time: 'Horários sob consulta', intensity: 'Consulte a equipe', color: 'magenta' }
+];
 
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Já faz 3 anos que faço hidroginástica. Amo demais. Todos são maravilhosos!"</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Cida Soares • Aluna Google</p>
-        </div>
+        /**
+         * Renderiza os cards da grade de horários filtrados por modalidade
+         */
+        function renderSchedule(filter = 'Todas') {
+            const container = document.getElementById('schedule-grid');
+            if (!container) return;
 
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Amo as aulas de spinning com a Marô de Pauli! Energia incrível em todas as aulas."</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Fernanda Santos • Aluna Google</p>
-        </div>
+            const filtered = filter === 'Todas'
+                ? scheduleData
+                : scheduleData.filter(item => item.modality === filter);
 
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Os professores são excelentes, muito atenciosos."</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Liliane Oliveira do Nascimento • Aluna Google</p>
-        </div>
+            container.innerHTML = filtered.map(item => {
+                const badgeClass = item.color === 'magenta'
+                    ? 'bg-magenta/20 text-pink-300 border-magenta/40'
+                    : item.color === 'electric'
+                        ? 'bg-electric/25 text-purple-200 border-electric/50'
+                        : 'bg-energy/15 text-energy border-energy/40';
 
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Academia acessível. Atendimento e profissionais ótimos. Vale a pena conhecer!"</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Elisete Locatelli • Aluna Google</p>
-        </div>
-
-        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
-          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
-          <p class="text-sm text-slate-300 leading-relaxed">"Excelente ambiente e grandes profissionais. Ótimas aulas e professores."</p>
-          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Matheus Andrade • Aluno Google</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Horários & Localização -->
-  <section id="horarios" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
-    <div class="grid lg:grid-cols-12 gap-8 items-stretch">
-      <!-- Horários -->
-      <div class="lg:col-span-6 rounded-3xl bg-brand-card border border-slate-800 p-7 sm:p-8 flex flex-col justify-between space-y-6">
-        <div>
-          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-cyan">Flexibilidade Total</span>
-          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Horários de Funcionamento</h2>
-          <p class="text-sm text-slate-400 mt-1">Horário estendido até meia-noite para você treinar sem pressa.</p>
-
-          <ul class="mt-6 space-y-3 text-sm">
-            <li class="flex justify-between py-2.5 border-b border-slate-800">
-              <span class="text-slate-300 font-medium">Segunda-feira</span>
-              <span class="text-white font-bold">05:30–12:00 • 13:00–21:30</span>
-            </li>
-            <li class="flex justify-between py-2.5 border-b border-slate-800">
-              <span class="text-slate-300 font-medium">Terça a Sexta-feira</span>
-              <span class="text-brand-cyan font-extrabold">05:30 às 00:00</span>
-            </li>
-            <li class="flex justify-between py-2.5 border-b border-slate-800">
-              <span class="text-slate-300 font-medium">Sábado</span>
-              <span class="text-brand-cyan font-extrabold">08:00 às 00:00</span>
-            </li>
-            <li class="flex justify-between py-2.5">
-              <span class="text-slate-400">Domingo</span>
-              <span class="text-slate-500 font-semibold">Fechado</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex flex-wrap gap-3">
-          <a
-            href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Gostaria%20de%20saber%20os%20valores%20dos%20planos%20da%20Atletic%20Comp."
-            target="_blank"
-            rel="noopener"
-            class="flex-1 text-center py-3.5 px-5 rounded-xl bg-brand-orange hover:bg-orange-500 text-white font-extrabold text-sm transition"
-          >
-            WhatsApp: (19) 98847-5441
-          </a>
-          <a
-            href="tel:+551936816399"
-            class="py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm transition"
-          >
-            Fixo: (19) 3681-6399
-          </a>
-        </div>
-      </div>
-
-      <!-- Endereço & Mapa -->
-      <div class="lg:col-span-6 rounded-3xl bg-brand-card border border-slate-800 p-7 sm:p-8 flex flex-col justify-between space-y-6">
-        <div class="space-y-3">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-orange">Onde Estamos</span>
-          <h2 class="text-2xl sm:text-3xl font-black text-white">Fácil Acesso em Rio Pardo</h2>
-          <p class="text-sm text-slate-300">
-            📍 <strong>Av. Santos Dumont, 444</strong> — Jardim Aeroporto, São José do Rio Pardo - SP, CEP 13720-000
-          </p>
-        </div>
-
-        <div class="rounded-2xl overflow-hidden border border-slate-700 h-64 bg-slate-900">
-          <iframe
-            title="Mapa Academia Atletic Comp"
-            src="https://www.google.com/maps?q=-21.6116704,-46.8902625&z=16&output=embed"
-            class="w-full h-full border-0"
-            loading="lazy"
-          ></iframe>
-        </div>
-
-        <a
-          href="https://www.google.com/maps/place/Academia+Atletic+Comp/@-21.6116704,-46.8902625,17z"
-          target="_blank"
-          rel="noopener"
-          class="w-full text-center py-3.5 px-5 rounded-xl bg-brand-cyan/15 hover:bg-brand-cyan/25 border border-brand-cyan/40 text-brand-cyan font-extrabold text-sm transition"
-        >
-          Abrir Rota no Google Maps ↗
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Rodapé -->
-  <footer class="border-t border-slate-800/80 py-10 px-4 sm:px-6 text-center text-xs text-slate-500 space-y-2">
-    <p class="text-slate-300 font-bold text-sm">Academia Atletic Comp • São José do Rio Pardo - SP</p>
-    <p>Av. Santos Dumont, 444 - Jardim Aeroporto • WhatsApp (19) 98847-5441 • Instagram @atleticcomp.oficial</p>
-  </footer>
-
-  <!-- Botão Flutuante WhatsApp -->
-  <a
-    href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Atletic%20Comp%20e%20quero%20agendar%20uma%20aula%20experimental!"
-    target="_blank"
-    rel="noopener"
-    aria-label="Falar no WhatsApp"
-    class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-2xl shadow-emerald-500/40 flex items-center justify-center transition transform hover:scale-105"
-  >
-    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-  </a>
-
-  <script>
-    function filterGallery(type) {
-      document.querySelectorAll('.media-card').forEach(card => {
-        if (type === 'all' || card.dataset.type === type) {
-          card.classList.remove('hidden');
-        } else {
-          card.classList.add('hidden');
+                return `
+                    <div class="glass-card rounded-2xl p-5 flex flex-col justify-between hover:-translate-y-1 transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg text-[10px] font-display font-bold uppercase tracking-wider border ${badgeClass}">
+                                    ${item.modality}
+                                </span>
+                                <span class="text-[11px] text-lavender font-medium">${item.days}</span>
+                            </div>
+                            <div class="font-display font-black text-xl text-white mb-1">${item.time}</div>
+                            <p class="text-xs text-lavender">${item.intensity}</p>
+                        </div>
+                        <button onclick="openBookingModal('${item.modality} (${item.days} - ${item.time})')" class="mt-5 w-full py-2.5 rounded-xl bg-white/5 hover:bg-energy hover:text-obsidian text-white font-display font-bold text-[11px] uppercase tracking-wider transition-colors cursor-pointer">
+                            Reservar Vaga
+                        </button>
+                    </div>
+                `;
+            }).join('');
         }
-      });
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.classList.remove('bg-brand-cyan', 'text-slate-950', 'font-extrabold');
-        btn.classList.add('bg-slate-800', 'text-slate-300', 'font-bold');
-      });
-      event.target.classList.remove('bg-slate-800', 'text-slate-300', 'font-bold');
-      event.target.classList.add('bg-brand-cyan', 'text-slate-950', 'font-extrabold');
-    }
-  </script>
+
+        /**
+         * Alterna o filtro ativo na grade de horários (RF03)
+         */
+        function filterSchedule(modality) {
+            renderSchedule(modality);
+
+            document.querySelectorAll('.schedule-filter-btn').forEach(btn => {
+                const isSelected = btn.getAttribute('data-filter') === modality;
+                if (isSelected) {
+                    btn.className = 'schedule-filter-btn active px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase tracking-wider bg-energy text-obsidian transition-all cursor-pointer';
+                } else {
+                    btn.className = 'schedule-filter-btn px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase tracking-wider bg-white/5 text-lavender hover:text-white border border-white/10 transition-all cursor-pointer';
+                }
+            });
+        }
+
+        /**
+         * Abre o modal de agendamento com a modalidade pré-selecionada (RF01)
+         */
+        function openBookingModal(presetModality = 'Aula Experimental Gratuita') {
+            const modal = document.getElementById('booking-modal');
+            const card = document.getElementById('booking-modal-card');
+            const select = document.getElementById('lead-modality');
+            const feedback = document.getElementById('booking-feedback');
+
+            feedback.classList.add('hidden');
+
+            // Adiciona opção dinâmica se não existir no select
+            let optionExists = Array.from(select.options).some(opt => opt.value === presetModality);
+            if (!optionExists) {
+                const newOpt = new Option(presetModality, presetModality, true, true);
+                select.add(newOpt);
+            } else {
+                select.value = presetModality;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            requestAnimationFrame(() => {
+                modal.classList.remove('opacity-0');
+                card.classList.remove('scale-95');
+                card.classList.add('scale-100');
+            });
+            document.body.style.overflow = 'hidden';
+        }
+
+        /**
+         * Fecha o modal de agendamento
+         */
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            const card = document.getElementById('booking-modal-card');
+
+            modal.classList.add('opacity-0');
+            card.classList.remove('scale-100');
+            card.classList.add('scale-95');
+
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 250);
+        }
+
+        /**
+         * Menu Mobile Drawer (RF04)
+         */
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeDrawerBtn = document.getElementById('close-drawer-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+
+        function openMobileDrawer() {
+            mobileDrawer.classList.remove('hidden');
+            mobileDrawer.classList.add('flex');
+            requestAnimationFrame(() => {
+                mobileDrawer.classList.remove('opacity-0');
+            });
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMobileDrawer() {
+            mobileDrawer.classList.add('opacity-0');
+            setTimeout(() => {
+                mobileDrawer.classList.add('hidden');
+                mobileDrawer.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 250);
+        }
+
+        mobileMenuBtn?.addEventListener('click', openMobileDrawer);
+        closeDrawerBtn?.addEventListener('click', closeMobileDrawer);
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', closeMobileDrawer);
+        });
+
+        /**
+         * Submissão do formulário -> Redirecionamento WhatsApp formatado
+         */
+        document.getElementById('booking-form')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            try {
+                const name = document.getElementById('lead-name').value.trim();
+                const phone = document.getElementById('lead-phone').value.trim();
+                const modality = document.getElementById('lead-modality').value;
+                const feedback = document.getElementById('booking-feedback');
+
+                if (!name || !phone) {
+                    feedback.textContent = 'Por favor, informe seu nome e WhatsApp para continuar.';
+                    feedback.classList.remove('hidden');
+                    return;
+                }
+
+                const message = `Olá, Academia Atletic Comp! 💪✨ Me chamo *${name}* (${phone}) e tenho interesse em: *${modality}*. Gostaria de agendar minha experiência!`;
+                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+                feedback.textContent = 'Tudo certo! Abrindo seu WhatsApp com a mensagem pronta...';
+                feedback.classList.remove('hidden');
+
+                setTimeout(() => {
+                    window.open(waUrl, '_blank', 'noopener,noreferrer');
+                    closeBookingModal();
+                    this.reset();
+                }, 700);
+            } catch (err) {
+                console.error('Erro ao iniciar WhatsApp:', err);
+            }
+        });
+
+        /**
+         * Fecha modal ao clicar fora ou pressionar ESC
+         */
+        document.getElementById('booking-modal')?.addEventListener('click', function(e) {
+            if (e.target === this) closeBookingModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeBookingModal();
+                closeMobileDrawer();
+            }
+        });
+
+        /**
+         * Header com efeito glassmorphism ao rolar + Parallax sutil no Hero
+         */
+        const header = document.getElementById('main-header');
+        const heroBg = document.getElementById('hero-bg');
+
+        // Carrossel sutil de fotos do Hero (com controles do layout de referência)
+        const heroSlides = ['atleticcomp.oficial/google_maps/maps_001.jpg','atleticcomp.oficial/2877153968897285372.webp','atleticcomp.oficial/3789626769822063634_3789626749915932699.jpg','atleticcomp.oficial/3578135880329919334_3578135860541271898.jpg'];
+        let currentHeroSlide = 0;
+        let heroAutoplay = true;
+        let heroSlideTimer = null;
+
+        function setHeroSlide(index) {
+            currentHeroSlide = ((index % heroSlides.length) + heroSlides.length) % heroSlides.length;
+            const img = document.getElementById('hero-slide-img');
+            if (img) {
+                const targetIndex = currentHeroSlide;
+                const nextSrc = heroSlides[targetIndex];
+                const nextImage = new Image();
+
+                const showNextSlide = () => {
+                    if (currentHeroSlide !== targetIndex) return;
+                    img.style.opacity = '0';
+                    setTimeout(() => {
+                        if (currentHeroSlide !== targetIndex) return;
+                        img.style.objectPosition = targetIndex === 0 ? 'center top' : '';
+                        img.src = nextSrc;
+                        requestAnimationFrame(() => {
+                            if (currentHeroSlide === targetIndex) img.style.opacity = '0.60';
+                        });
+                    }, 500);
+                };
+
+                nextImage.onload = showNextSlide;
+                nextImage.onerror = showNextSlide;
+                nextImage.src = nextSrc;
+            }
+            document.querySelectorAll('.hero-dot').forEach((dot, i) => {
+                if (i === currentHeroSlide) {
+                    dot.className = 'hero-dot w-8 h-1 rounded-full bg-energy transition-all cursor-pointer';
+                } else {
+                    dot.className = 'hero-dot w-5 h-1 rounded-full bg-white/25 hover:bg-white/50 transition-all cursor-pointer';
+                }
+            });
+        }
+
+        function toggleHeroAutoplay() {
+            heroAutoplay = !heroAutoplay;
+            const btn = document.getElementById('hero-slide-toggle');
+            if (btn) {
+                btn.innerHTML = heroAutoplay
+                    ? '<i data-lucide="pause" class="w-3 h-3"></i>'
+                    : '<i data-lucide="play" class="w-3 h-3"></i>';
+                if (window.lucide) lucide.createIcons();
+            }
+        }
+
+        function startHeroAutoplay() {
+            clearInterval(heroSlideTimer);
+            heroSlideTimer = setInterval(() => {
+                if (heroAutoplay && !document.body.classList.contains('sf-active-mode')) {
+                    setHeroSlide((currentHeroSlide + 1) % heroSlides.length);
+                }
+            }, 6500);
+        }
+
+        // Atualiza os 2 cards flutuantes do Hero com base no horário atual
+        function updateHeroLiveCards() {
+            const now = new Date();
+            const day = now.getDay(); // 0 = Dom, 6 = Sáb
+            const hour = now.getHours() + now.getMinutes() / 60;
+
+            const statusLabel = document.getElementById('hero-status-label');
+            const statusSub = document.getElementById('hero-status-sub');
+            const statusHour = document.getElementById('hero-status-hour');
+            const statusBar = document.getElementById('hero-status-bar');
+            const statusDot = document.getElementById('hero-status-dot');
+
+            const isWeekday = day >= 1 && day <= 5;
+            const isSat = day === 6;
+
+            if (isWeekday && hour >= 6 && hour < 22) {
+                if (statusLabel) statusLabel.textContent = 'Aberto agora';
+                if (statusSub) statusSub.textContent = 'FECHA HOJE ÀS';
+                if (statusHour) statusHour.textContent = '22h';
+                const pct = Math.min(100, Math.max(8, ((hour - 6) / 16) * 100));
+                if (statusBar) statusBar.style.width = `${pct}%`;
+            } else if (isSat && hour >= 8 && hour < 13) {
+                if (statusLabel) statusLabel.textContent = 'Aberto agora';
+                if (statusSub) statusSub.textContent = 'SÁBADO • FECHA ÀS';
+                if (statusHour) statusHour.textContent = '13h';
+                const pct = Math.min(100, Math.max(8, ((hour - 8) / 5) * 100));
+                if (statusBar) statusBar.style.width = `${pct}%`;
+            } else {
+                if (statusLabel) statusLabel.textContent = 'Fechado';
+                if (statusSub) statusSub.textContent = day === 5 && hour >= 22 ? 'ABRE AMANHÃ ÀS' : 'ABRE ÀS';
+                if (statusHour) statusHour.textContent = (day === 5 && hour >= 22) || (isSat && hour < 8) ? '08h' : '06h';
+                if (statusBar) statusBar.style.width = '14%';
+                if (statusDot) statusDot.className = 'w-2 h-2 rounded-full bg-lavender/50';
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            if (scrollY > 40) {
+                header.classList.add('header-scrolled');
+                header.classList.remove('py-4');
+                header.classList.add('py-3');
+            } else {
+                header.classList.remove('header-scrolled');
+                header.classList.remove('py-3');
+                header.classList.add('py-4');
+            }
+
+            // Parallax sutil apenas quando hero está visível
+            if (heroBg && scrollY < window.innerHeight) {
+                heroBg.style.transform = `scale(1.03) translateY(${scrollY * 0.12}px)`;
+            }
+        }, { passive: true });
+
+        /**
+         * Animação de Contadores (KPIs) & Scroll Reveal via IntersectionObserver
+         */
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                if (counter.dataset.animated) return;
+                counter.dataset.animated = 'true';
+
+                const target = +counter.getAttribute('data-target');
+                const duration = 1400;
+                const startTime = performance.now();
+
+                function update(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    // Ease-out cubic
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    counter.textContent = Math.floor(eased * target);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(update);
+                    } else {
+                        counter.textContent = target;
+                    }
+                }
+                requestAnimationFrame(update);
+            });
+        }
+
+        // Inicialização ao carregar o DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            // Inicializa ícones Lucide
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+
+            // Atualiza ano no rodapé
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // Renderiza grade inicial
+            renderSchedule('Todas');
+
+            // Atualiza cards flutuantes e inicia rotação sutil de fotos do Hero
+            updateHeroLiveCards();
+            startHeroAutoplay();
+
+            // Observer para Scroll Reveal
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        if (entry.target.querySelector('.counter')) {
+                            animateCounters();
+                        }
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+        });
+    </script>
+
+
+
+    <!-- Barra Superior de Controle -->
+    <div id="sf-toolbar" data-studio-factory="true">
+        <div style="display:flex;align-items:center;gap:10px;overflow-x:auto;">
+            <div style="display:flex;align-items:center;gap:8px;padding-right:8px;border-right:1px solid rgba(255,255,255,0.12);">
+                <span style="width:10px;height:10px;border-radius:99px;background:#F44336;box-shadow:0 0 10px #F44336;"></span>
+                <span style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:12px;letter-spacing:0.06em;">STUDIO <span style="color:#F44336;font-style:italic;">FACTORY</span></span>
+            </div>
+
+            <button id="sf-mode-select" class="sf-btn sf-btn-active" type="button" title="Clique para selecionar e editar">
+                ↖ Selecionar
+            </button>
+            <button id="sf-mode-drag" class="sf-btn" type="button" title="Clique e arraste qualquer elemento livremente">
+                ✥ Arrastar Livre
+            </button>
+            <button id="sf-undo-btn" class="sf-btn" type="button" title="Desfazer (Ctrl+Z)">
+                ↶ Desfazer
+            </button>
+            <button id="sf-redo-btn" class="sf-btn" type="button" title="Refazer (Ctrl+Y)">
+                ↷ Refazer
+            </button>
+            <button id="sf-global-btn" class="sf-btn" type="button" title="Configurar WhatsApp Global">
+                ⚙ WhatsApp
+            </button>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:8px;overflow-x:auto;">
+            <button id="sf-toggle-inspector" class="sf-btn" type="button" title="Mostrar/Ocultar Inspetor">
+                ◧ Painel
+            </button>
+            <button id="sf-export-studio-btn" class="sf-btn sf-btn-purple" type="button" title="Baixar HTML com o Studio Factory incluso para continuar editando depois">
+                ⬇ Exportar c/ Studio
+            </button>
+            <button id="sf-export-final-btn" class="sf-btn sf-btn-primary" type="button" title="Baixar HTML limpo de produção sem o Studio Factory">
+                🚀 Exportar Site Final
+            </button>
+            <button id="sf-close-btn" class="sf-btn sf-btn-danger" type="button" title="Fechar Studio e visualizar o site">
+                ✕ Sair
+            </button>
+        </div>
+    </div>
+
+    <!-- Barra Rápida Flutuante sobre o Elemento Selecionado -->
+    <div id="sf-quick-bar" data-studio-factory="true">
+        <span id="sf-quick-tag" style="font-size:10px;font-weight:800;color:#F44336;padding:0 6px;text-transform:uppercase;">TAG</span>
+        <button id="sf-quick-drag" type="button" title="Segure e arraste para mover">✥ Mover</button>
+        <button id="sf-quick-parent" type="button" title="Selecionar caixa pai">↑ Pai</button>
+        <button id="sf-quick-dup" type="button" title="Duplicar elemento">⧉</button>
+        <button id="sf-quick-del" type="button" title="Excluir elemento" style="color:#FF80AB;">🗑</button>
+    </div>
+
+    <!-- Painel Inspetor Completo -->
+    <aside id="sf-inspector" data-studio-factory="true">
+        <!-- Cabeçalho do Inspetor -->
+        <div style="padding:12px 14px;border-bottom:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:space-between;background:rgba(74,14,110,0.3);">
+            <div>
+                <div style="font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:#F44336;font-weight:800;">Inspetor de Elemento</div>
+                <div id="sf-selected-info" style="font-size:12px;color:#FFFFFF;font-weight:600;margin-top:2px;">Clique em algo no site</div>
+            </div>
+            <button id="sf-select-parent-btn" class="sf-btn" type="button" title="Subir para o elemento pai">↑ Pai</button>
+        </div>
+
+        <!-- Abas do Inspetor -->
+        <div style="display:flex;border-bottom:1px solid rgba(255,255,255,0.1);background:rgba(11,7,16,0.6);">
+            <button class="sf-tab-btn sf-tab-active" data-sf-tab="texto" type="button">Texto</button>
+            <button class="sf-tab-btn" data-sf-tab="caixa" type="button">Caixa</button>
+            <button class="sf-tab-btn" data-sf-tab="layout" type="button">Posição</button>
+            <button class="sf-tab-btn" data-sf-tab="midia" type="button">Foto/Link</button>
+            <button class="sf-tab-btn" data-sf-tab="inserir" type="button">+ Novo</button>
+        </div>
+
+        <!-- Conteúdo das Abas -->
+        <div class="sf-inspector-body">
+            <!-- ABA 1: TEXTO -->
+            <div class="sf-tab-panel" data-sf-panel="texto" style="display:flex;flex-direction:column;gap:12px;">
+                <div>
+                    <div class="sf-field-label">
+                        <span>Conteúdo do Texto</span>
+                        <button id="sf-inline-edit-btn" class="sf-btn" style="padding:3px 7px;font-size:10px;" type="button">✎ Editar na Tela</button>
+                    </div>
+                    <textarea id="sf-text-content" class="sf-textarea" rows="3" placeholder="Selecione um texto para editar..."></textarea>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Cor do Texto</span><span id="sf-text-color-hex">#FFFFFF</span></div>
+                    <div style="display:flex;gap:8px;align-items:center;">
+                        <input id="sf-text-color" type="color" value="#ffffff" style="width:42px;height:34px;border:none;border-radius:8px;background:transparent;cursor:pointer;">
+                        <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#FFFFFF" style="background:#FFFFFF;" title="Branco"></button>
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#F44336" style="background:#F44336;" title="Amarelo Energia"></button>
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#B8CCE3" style="background:#B8CCE3;" title="Lavanda"></button>
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#061326" style="background:#061326;" title="Preto Obsidiana"></button>
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#1686D9" style="background:#1686D9;" title="Roxo Elétrico"></button>
+                            <button type="button" class="sf-swatch" data-color-target="color" data-color="#E53935" style="background:#E53935;" title="Magenta"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Tamanho (px)</span><span id="sf-font-size-val">--</span></div>
+                        <input id="sf-font-size" class="sf-range" type="range" min="10" max="120" value="16">
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Peso</span></div>
+                        <select id="sf-font-weight" class="sf-select">
+                            <option value="">Padrão</option>
+                            <option value="300">Leve (300)</option>
+                            <option value="400">Normal (400)</option>
+                            <option value="600">Semibold (600)</option>
+                            <option value="700">Negrito (700)</option>
+                            <option value="800">ExtraBold (800)</option>
+                            <option value="900">Black (900)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Fonte</span></div>
+                        <select id="sf-font-family" class="sf-select">
+                            <option value="">Padrão</option>
+                            <option value="'Montserrat', sans-serif">Montserrat</option>
+                            <option value="'Inter', sans-serif">Inter</option>
+                            <option value="Georgia, serif">Serif Editorial</option>
+                            <option value="monospace">Monospace</option>
+                        </select>
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Alinhamento</span></div>
+                        <select id="sf-text-align" class="sf-select">
+                            <option value="">Padrão</option>
+                            <option value="left">Esquerda</option>
+                            <option value="center">Centro</option>
+                            <option value="right">Direita</option>
+                            <option value="justify">Justificado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display:flex;gap:6px;">
+                    <button id="sf-toggle-italic" class="sf-btn" style="flex:1;justify-content:center;" type="button"><i>Itálico</i></button>
+                    <button id="sf-toggle-upper" class="sf-btn" style="flex:1;justify-content:center;" type="button">MAIÚSC.</button>
+                    <button id="sf-toggle-underline" class="sf-btn" style="flex:1;justify-content:center;" type="button"><u>Sublin.</u></button>
+                </div>
+            </div>
+
+            <!-- ABA 2: CAIXA & ESTILO -->
+            <div class="sf-tab-panel" data-sf-panel="caixa" style="display:none;flex-direction:column;gap:12px;">
+                <div>
+                    <div class="sf-field-label">
+                        <span>Cor de Fundo</span>
+                        <button id="sf-bg-transparent" class="sf-btn" style="padding:2px 6px;font-size:9px;" type="button">Transparente</button>
+                    </div>
+                    <div style="display:flex;gap:8px;align-items:center;">
+                        <input id="sf-bg-color" type="color" value="#170c24" style="width:42px;height:34px;border:none;border-radius:8px;background:transparent;cursor:pointer;">
+                        <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#061326" style="background:#061326;"></button>
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#0B1F3A" style="background:#0B1F3A;"></button>
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#0B4F91" style="background:#0B4F91;"></button>
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#1686D9" style="background:#1686D9;"></button>
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#E53935" style="background:#E53935;"></button>
+                            <button type="button" class="sf-swatch" data-color-target="backgroundColor" data-color="#F44336" style="background:#F44336;"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Opacidade</span><span id="sf-opacity-val">100%</span></div>
+                    <input id="sf-opacity" class="sf-range" type="range" min="0" max="100" value="100">
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Borda (px)</span><span id="sf-border-width-val">0</span></div>
+                        <input id="sf-border-width" class="sf-range" type="range" min="0" max="12" value="0">
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Cor Borda</span></div>
+                        <input id="sf-border-color" type="color" value="#ffd600" style="width:100%;height:30px;border:none;border-radius:8px;background:transparent;cursor:pointer;">
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Arredondamento (px)</span><span id="sf-radius-val">--</span></div>
+                    <input id="sf-radius" class="sf-range" type="range" min="0" max="80" value="16">
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Espaçamento Interno / Padding (px)</span><span id="sf-padding-val">--</span></div>
+                    <input id="sf-padding" class="sf-range" type="range" min="0" max="80" value="16">
+                </div>
+            </div>
+
+            <!-- ABA 3: POSIÇÃO & TAMANHO -->
+            <div class="sf-tab-panel" data-sf-panel="layout" style="display:none;flex-direction:column;gap:12px;">
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Posição X (px)</span><span id="sf-pos-x-val">0</span></div>
+                        <input id="sf-pos-x" class="sf-range" type="range" min="-400" max="400" value="0">
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Posição Y (px)</span><span id="sf-pos-y-val">0</span></div>
+                        <input id="sf-pos-y" class="sf-range" type="range" min="-400" max="400" value="0">
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Escala / Zoom</span><span id="sf-scale-val">100%</span></div>
+                    <input id="sf-scale" class="sf-range" type="range" min="40" max="200" value="100">
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Largura (ex: 300px, 100%)</span></div>
+                        <input id="sf-width" class="sf-input" type="text" placeholder="auto">
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Altura (ex: 200px)</span></div>
+                        <input id="sf-height" class="sf-input" type="text" placeholder="auto">
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Camada (Z-Index)</span><span id="sf-zindex-val">auto</span></div>
+                    <input id="sf-zindex" class="sf-range" type="range" min="0" max="50" value="1">
+                </div>
+
+                <button id="sf-reset-transform" class="sf-btn" style="justify-content:center;" type="button">↺ Resetar Posição & Escala</button>
+            </div>
+
+            <!-- ABA 4: FOTO & LINK -->
+            <div class="sf-tab-panel" data-sf-panel="midia" style="display:none;flex-direction:column;gap:12px;">
+                <div id="sf-img-finder-box" style="display:none;padding:10px;border-radius:12px;background:rgba(255,214,0,0.1);border:1px solid rgba(255,214,0,0.35);">
+                    <div style="font-size:11px;color:#F44336;font-weight:700;margin-bottom:6px;">Foto detectada neste bloco!</div>
+                    <button id="sf-select-nearby-img" class="sf-btn sf-btn-primary" style="width:100%;justify-content:center;" type="button">📷 Selecionar Foto deste Bloco</button>
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>URL da Imagem / Foto</span></div>
+                    <input id="sf-img-url" class="sf-input" type="text" placeholder="https://...">
+                </div>
+
+                <div>
+                    <div class="sf-field-label"><span>Ou Enviar Foto do Computador</span></div>
+                    <input id="sf-img-upload" type="file" accept="image/*" class="sf-input" style="padding:6px;">
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <div>
+                        <div class="sf-field-label"><span>Enquadramento</span></div>
+                        <select id="sf-img-fit" class="sf-select">
+                            <option value="cover">Preencher (Cover)</option>
+                            <option value="contain">Conter (Contain)</option>
+                            <option value="fill">Esticar (Fill)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <div class="sf-field-label"><span>Foco da Foto</span></div>
+                        <select id="sf-img-pos" class="sf-select">
+                            <option value="center">Centro</option>
+                            <option value="top">Topo</option>
+                            <option value="bottom">Base</option>
+                            <option value="left">Esquerda</option>
+                            <option value="right">Direita</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:10px;">
+                    <div class="sf-field-label"><span>Link (href) — Para Links & Botões</span></div>
+                    <input id="sf-link-href" class="sf-input" type="text" placeholder="https://... ou #secao">
+                </div>
+            </div>
+
+            <!-- ABA 5: INSERIR NOVOS ELEMENTOS -->
+            <div class="sf-tab-panel" data-sf-panel="inserir" style="display:none;flex-direction:column;gap:10px;">
+                <p style="font-size:11px;color:#B8CCE3;line-height:1.4;">
+                    Os novos elementos serão inseridos dentro do bloco selecionado atualmente (ou no topo da seção).
+                </p>
+                <button class="sf-btn sf-btn-purple" style="justify-content:center;padding:10px;" type="button" onclick="window.StudioFactory.insertElement('heading')">+ Adicionar Título Cinematográfico</button>
+                <button class="sf-btn sf-btn-purple" style="justify-content:center;padding:10px;" type="button" onclick="window.StudioFactory.insertElement('text')">+ Adicionar Caixa de Texto</button>
+                <button class="sf-btn sf-btn-primary" style="justify-content:center;padding:10px;" type="button" onclick="window.StudioFactory.insertElement('button')">+ Adicionar Botão Amarelo</button>
+                <button class="sf-btn" style="justify-content:center;padding:10px;" type="button" onclick="window.StudioFactory.insertElement('badge')">+ Adicionar Selo / Badge</button>
+                <button class="sf-btn" style="justify-content:center;padding:10px;" type="button" onclick="window.StudioFactory.insertElement('image')">+ Adicionar Nova Foto</button>
+            </div>
+        </div>
+
+        <!-- Rodapé de Ações do Elemento -->
+        <div style="padding:10px 14px;border-top:1px solid rgba(255,255,255,0.1);background:rgba(11,7,16,0.8);display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;">
+            <button id="sf-dup-btn" class="sf-btn" style="justify-content:center;" type="button">⧉ Duplicar</button>
+            <button id="sf-hide-btn" class="sf-btn" style="justify-content:center;" type="button">👁 Ocultar</button>
+            <button id="sf-del-btn" class="sf-btn sf-btn-danger" style="justify-content:center;" type="button">🗑 Excluir</button>
+        </div>
+    </aside>
+
+    <!-- Modal Auxiliar (WhatsApp Global / Cópia de Código) -->
+    <div id="sf-modal" data-studio-factory="true">
+        <div style="width:100%;max-width:460px;background:#0B1F3A;border:1px solid rgba(255,214,0,0.4);border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,0.8);font-family:'Inter',sans-serif;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                <h3 id="sf-modal-title" style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:16px;text-transform:uppercase;color:#F44336;">Configurações</h3>
+                <button id="sf-modal-close" class="sf-btn" type="button">✕</button>
+            </div>
+            <div id="sf-modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Toast de Notificações -->
+    <div id="sf-toast" data-studio-factory="true"></div>
+
+    <!-- Motor JavaScript do Studio Factory -->
+    <script data-studio-factory="true">
+        (function() {
+            const SF = {
+                active: false,
+                dragMode: false,
+                selected: null,
+                hovered: null,
+                nearbyImg: null,
+                history: [],
+                historyIndex: -1,
+                dragging: null,
+                lastExportHtml: '',
+            };
+
+            const els = {
+                launcher: document.getElementById('sf-launcher'),
+                toolbar: document.getElementById('sf-toolbar'),
+                inspector: document.getElementById('sf-inspector'),
+                quickBar: document.getElementById('sf-quick-bar'),
+                quickTag: document.getElementById('sf-quick-tag'),
+                selectedInfo: document.getElementById('sf-selected-info'),
+                toast: document.getElementById('sf-toast'),
+                modal: document.getElementById('sf-modal'),
+                modalTitle: document.getElementById('sf-modal-title'),
+                modalContent: document.getElementById('sf-modal-content'),
+            };
+
+            function showToast(msg) {
+                els.toast.textContent = msg;
+                els.toast.classList.add('sf-show');
+                clearTimeout(SF.toastTimer);
+                SF.toastTimer = setTimeout(() => els.toast.classList.remove('sf-show'), 2800);
+            }
+
+            function isStudioElement(node) {
+                return !node || !(node instanceof Element) || !!node.closest('[data-studio-factory="true"]');
+            }
+
+            // =====================================================
+            // HISTÓRICO (UNDO / REDO)
+            // =====================================================
+            function captureSnapshot() {
+                const header = document.querySelector('header');
+                const main = document.querySelector('main');
+                const footer = document.querySelector('footer');
+                return {
+                    header: header ? header.innerHTML : '',
+                    main: main ? main.innerHTML : '',
+                    footer: footer ? footer.innerHTML : '',
+                };
+            }
+
+            function saveState() {
+                // Limpa classes temporárias antes de salvar snapshot
+                const prevSelected = SF.selected;
+                if (prevSelected) prevSelected.classList.remove('sf-selected', 'sf-hover', 'sf-editing-text');
+                const snap = captureSnapshot();
+                if (prevSelected) prevSelected.classList.add('sf-selected');
+
+                SF.history = SF.history.slice(0, SF.historyIndex + 1);
+                SF.history.push(snap);
+                if (SF.history.length > 25) SF.history.shift();
+                SF.historyIndex = SF.history.length - 1;
+            }
+
+            function applySnapshot(snap) {
+                if (!snap) return;
+                clearSelection();
+                const header = document.querySelector('header');
+                const main = document.querySelector('main');
+                const footer = document.querySelector('footer');
+                if (header) header.innerHTML = snap.header;
+                if (main) main.innerHTML = snap.main;
+                if (footer) footer.innerHTML = snap.footer;
+                if (window.lucide) lucide.createIcons();
+            }
+
+            function undo() {
+                if (SF.historyIndex > 0) {
+                    SF.historyIndex--;
+                    applySnapshot(SF.history[SF.historyIndex]);
+                    showToast('Alteração desfeita');
+                } else {
+                    showToast('Nada para desfazer');
+                }
+            }
+
+            function redo() {
+                if (SF.historyIndex < SF.history.length - 1) {
+                    SF.historyIndex++;
+                    applySnapshot(SF.history[SF.historyIndex]);
+                    showToast('Alteração refeita');
+                } else {
+                    showToast('Nada para refazer');
+                }
+            }
+
+            // =====================================================
+            // ATIVAR / DESATIVAR STUDIO
+            // =====================================================
+            function openStudio() {
+                SF.active = true;
+                document.body.classList.add('sf-active-mode');
+                els.launcher.style.display = 'none';
+                els.toolbar.classList.add('sf-open');
+                els.inspector.classList.add('sf-open');
+                // Garante que todos os elementos reveal fiquem visíveis para edição
+                document.querySelectorAll('.reveal').forEach(r => r.classList.add('active'));
+                if (SF.history.length === 0) saveState();
+                showToast('Studio Factory ativado! Clique em qualquer elemento para editar.');
+            }
+
+            function closeStudio() {
+                SF.active = false;
+                SF.dragMode = false;
+                clearSelection();
+                document.body.classList.remove('sf-active-mode', 'sf-drag-cursor');
+                els.toolbar.classList.remove('sf-open');
+                els.inspector.classList.remove('sf-open');
+                els.launcher.style.display = 'inline-flex';
+                showToast('Modo visualização restaurado');
+            }
+
+            // =====================================================
+            // SELEÇÃO & SINCRONIZAÇÃO DO INSPETOR
+            // =====================================================
+            function rgbToHex(rgb) {
+                if (!rgb || rgb === 'transparent' || rgb === 'rgba(0, 0, 0, 0)') return '#170c24';
+                const match = rgb.match(/\d+/g);
+                if (!match || match.length < 3) return '#ffffff';
+                return '#' + match.slice(0, 3).map(x => parseInt(x, 10).toString(16).padStart(2, '0')).join('');
+            }
+
+            function clearSelection() {
+                if (SF.selected) {
+                    SF.selected.classList.remove('sf-selected', 'sf-editing-text');
+                    SF.selected.removeAttribute('contenteditable');
+                }
+                if (SF.hovered) SF.hovered.classList.remove('sf-hover');
+                SF.selected = null;
+                SF.hovered = null;
+                els.quickBar.style.display = 'none';
+                els.selectedInfo.textContent = 'Clique em algo no site';
+            }
+
+            function positionQuickBar() {
+                if (!SF.selected || !SF.active) {
+                    els.quickBar.style.display = 'none';
+                    return;
+                }
+                const rect = SF.selected.getBoundingClientRect();
+                const top = Math.max(62, rect.top - 38);
+                const left = Math.max(10, Math.min(window.innerWidth - 260, rect.left));
+                els.quickBar.style.top = top + 'px';
+                els.quickBar.style.left = left + 'px';
+                els.quickBar.style.display = 'flex';
+                els.quickTag.textContent = SF.selected.tagName.toLowerCase();
+            }
+
+            function selectElement(el) {
+                if (!el || isStudioElement(el) || el === document.body || el === document.documentElement) return;
+                clearSelection();
+                SF.selected = el;
+                el.classList.add('sf-selected');
+                positionQuickBar();
+                syncInspectorFromElement(el);
+            }
+
+            function syncInspectorFromElement(el) {
+                const cs = window.getComputedStyle(el);
+                const tag = el.tagName.toLowerCase();
+                els.selectedInfo.textContent = `<${tag}> ${el.id ? '#' + el.id : ''}`;
+
+                // Texto
+                document.getElementById('sf-text-content').value = el.innerText || '';
+                const textHex = rgbToHex(cs.color);
+                document.getElementById('sf-text-color').value = textHex;
+                document.getElementById('sf-text-color-hex').textContent = textHex.toUpperCase();
+
+                const fs = parseInt(cs.fontSize, 10) || 16;
+                document.getElementById('sf-font-size').value = Math.min(120, Math.max(10, fs));
+                document.getElementById('sf-font-size-val').textContent = fs + 'px';
+                document.getElementById('sf-font-weight').value = el.style.fontWeight || '';
+                document.getElementById('sf-text-align').value = el.style.textAlign || '';
+
+                // Caixa
+                const bgHex = rgbToHex(cs.backgroundColor);
+                document.getElementById('sf-bg-color').value = bgHex;
+                const op = Math.round((parseFloat(cs.opacity) || 1) * 100);
+                document.getElementById('sf-opacity').value = op;
+                document.getElementById('sf-opacity-val').textContent = op + '%';
+
+                const bw = parseInt(cs.borderWidth, 10) || 0;
+                document.getElementById('sf-border-width').value = Math.min(12, bw);
+                document.getElementById('sf-border-width-val').textContent = bw + 'px';
+
+                const rad = parseInt(cs.borderRadius, 10) || 0;
+                document.getElementById('sf-radius').value = Math.min(80, rad);
+                document.getElementById('sf-radius-val').textContent = rad + 'px';
+
+                const pad = parseInt(cs.paddingTop, 10) || 0;
+                document.getElementById('sf-padding').value = Math.min(80, pad);
+                document.getElementById('sf-padding-val').textContent = pad + 'px';
+
+                // Posição & Escala
+                const tx = parseFloat(el.dataset.sfTx || '0');
+                const ty = parseFloat(el.dataset.sfTy || '0');
+                const sc = parseFloat(el.dataset.sfScale || '100');
+                document.getElementById('sf-pos-x').value = tx;
+                document.getElementById('sf-pos-x-val').textContent = tx + 'px';
+                document.getElementById('sf-pos-y').value = ty;
+                document.getElementById('sf-pos-y-val').textContent = ty + 'px';
+                document.getElementById('sf-scale').value = sc;
+                document.getElementById('sf-scale-val').textContent = sc + '%';
+
+                document.getElementById('sf-width').value = el.style.width || '';
+                document.getElementById('sf-height').value = el.style.height || '';
+                document.getElementById('sf-zindex-val').textContent = el.style.zIndex || 'auto';
+
+                // Foto & Link
+                const imgFinderBox = document.getElementById('sf-img-finder-box');
+                if (tag === 'img') {
+                    imgFinderBox.style.display = 'none';
+                    SF.nearbyImg = el;
+                    document.getElementById('sf-img-url').value = el.getAttribute('src') || '';
+                    document.getElementById('sf-img-fit').value = el.style.objectFit || 'cover';
+                    document.getElementById('sf-img-pos').value = el.style.objectPosition || 'center';
+                } else {
+                    const foundImg = el.querySelector('img') || el.closest('article, section')?.querySelector('img');
+                    if (foundImg) {
+                        SF.nearbyImg = foundImg;
+                        imgFinderBox.style.display = 'block';
+                        document.getElementById('sf-img-url').value = foundImg.getAttribute('src') || '';
+                    } else {
+                        SF.nearbyImg = null;
+                        imgFinderBox.style.display = 'none';
+                        document.getElementById('sf-img-url').value = '';
+                    }
+                }
+
+                const linkEl = tag === 'a' ? el : el.closest('a');
+                document.getElementById('sf-link-href').value = linkEl ? (linkEl.getAttribute('href') || '') : '';
+            }
+
+            function applyTransform(el) {
+                if (!el) return;
+                const tx = parseFloat(el.dataset.sfTx || '0');
+                const ty = parseFloat(el.dataset.sfTy || '0');
+                const sc = parseFloat(el.dataset.sfScale || '100') / 100;
+                el.style.transform = `translate(${tx}px, ${ty}px) scale(${sc})`;
+                positionQuickBar();
+            }
+
+            // =====================================================
+            // EVENTOS NO CANVAS (HOVER, CLICK, DOUBLE-CLICK, DRAG)
+            // =====================================================
+            document.addEventListener('mouseover', (e) => {
+                if (!SF.active || isStudioElement(e.target)) return;
+                if (SF.hovered && SF.hovered !== SF.selected) SF.hovered.classList.remove('sf-hover');
+                SF.hovered = e.target;
+                if (SF.hovered !== SF.selected) SF.hovered.classList.add('sf-hover');
+            }, true);
+
+            document.addEventListener('click', (e) => {
+                if (!SF.active || isStudioElement(e.target)) return;
+                if (SF.selected && SF.selected.isContentEditable && SF.selected.contains(e.target)) return;
+                e.preventDefault();
+                e.stopPropagation();
+                selectElement(e.target);
+            }, true);
+
+            document.addEventListener('dblclick', (e) => {
+                if (!SF.active || isStudioElement(e.target)) return;
+                e.preventDefault();
+                e.stopPropagation();
+                selectElement(e.target);
+                enableInlineTextEdit();
+            }, true);
+
+            function enableInlineTextEdit() {
+                if (!SF.selected) return;
+                SF.selected.setAttribute('contenteditable', 'true');
+                SF.selected.classList.add('sf-editing-text');
+                SF.selected.focus();
+                showToast('Editando texto direto na tela (clique fora para finalizar)');
+            }
+
+            // Arrastar Livre (via modo Arrastar ou botão ✥ Mover)
+            function startDrag(e, targetEl) {
+                if (!targetEl) return;
+                e.preventDefault();
+                const startX = e.clientX || (e.touches && e.touches[0].clientX) || 0;
+                const startY = e.clientY || (e.touches && e.touches[0].clientY) || 0;
+                const origTx = parseFloat(targetEl.dataset.sfTx || '0');
+                const origTy = parseFloat(targetEl.dataset.sfTy || '0');
+                SF.dragging = { el: targetEl, startX, startY, origTx, origTy };
+            }
+
+            document.addEventListener('mousedown', (e) => {
+                if (!SF.active || !SF.dragMode || isStudioElement(e.target)) return;
+                selectElement(e.target);
+                startDrag(e, e.target);
+            }, true);
+
+            document.getElementById('sf-quick-drag').addEventListener('mousedown', (e) => {
+                if (SF.selected) startDrag(e, SF.selected);
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (!SF.dragging) return;
+                const dx = e.clientX - SF.dragging.startX;
+                const dy = e.clientY - SF.dragging.startY;
+                const newTx = Math.round(SF.dragging.origTx + dx);
+                const newTy = Math.round(SF.dragging.origTy + dy);
+                SF.dragging.el.dataset.sfTx = newTx;
+                SF.dragging.el.dataset.sfTy = newTy;
+                applyTransform(SF.dragging.el);
+                document.getElementById('sf-pos-x').value = Math.max(-400, Math.min(400, newTx));
+                document.getElementById('sf-pos-x-val').textContent = newTx + 'px';
+                document.getElementById('sf-pos-y').value = Math.max(-400, Math.min(400, newTy));
+                document.getElementById('sf-pos-y-val').textContent = newTy + 'px';
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (SF.dragging) {
+                    SF.dragging = null;
+                    saveState();
+                }
+            });
+
+            window.addEventListener('scroll', positionQuickBar, { passive: true });
+            window.addEventListener('resize', positionQuickBar);
+
+            // Atalhos Ctrl+Z / Ctrl+Y
+            document.addEventListener('keydown', (e) => {
+                if (!SF.active) return;
+                if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
+                    if (document.activeElement && (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA' || document.activeElement.isContentEditable)) return;
+                    e.preventDefault();
+                    undo();
+                } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y') {
+                    e.preventDefault();
+                    redo();
+                }
+            });
+
+            // =====================================================
+            // CONTROLES DO INSPETOR
+            // =====================================================
+            // Abas
+            document.querySelectorAll('.sf-tab-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const tab = btn.dataset.sfTab;
+                    document.querySelectorAll('.sf-tab-btn').forEach(b => b.classList.remove('sf-tab-active'));
+                    btn.classList.add('sf-tab-active');
+                    document.querySelectorAll('.sf-tab-panel').forEach(p => {
+                        p.style.display = p.dataset.sfPanel === tab ? 'flex' : 'none';
+                    });
+                });
+            });
+
+            // Texto
+            document.getElementById('sf-inline-edit-btn').addEventListener('click', enableInlineTextEdit);
+            document.getElementById('sf-text-content').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.innerText = e.target.value;
+            });
+            document.getElementById('sf-text-content').addEventListener('change', saveState);
+
+            document.getElementById('sf-text-color').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.color = e.target.value;
+                document.getElementById('sf-text-color-hex').textContent = e.target.value.toUpperCase();
+            });
+            document.getElementById('sf-text-color').addEventListener('change', saveState);
+
+            document.getElementById('sf-font-size').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.fontSize = e.target.value + 'px';
+                document.getElementById('sf-font-size-val').textContent = e.target.value + 'px';
+            });
+            document.getElementById('sf-font-size').addEventListener('change', saveState);
+
+            document.getElementById('sf-font-weight').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.fontWeight = e.target.value;
+                saveState();
+            });
+            document.getElementById('sf-font-family').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.fontFamily = e.target.value;
+                saveState();
+            });
+            document.getElementById('sf-text-align').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.textAlign = e.target.value;
+                saveState();
+            });
+
+            document.getElementById('sf-toggle-italic').addEventListener('click', () => {
+                if (!SF.selected) return;
+                SF.selected.style.fontStyle = SF.selected.style.fontStyle === 'italic' ? 'normal' : 'italic';
+                saveState();
+            });
+            document.getElementById('sf-toggle-upper').addEventListener('click', () => {
+                if (!SF.selected) return;
+                SF.selected.style.textTransform = SF.selected.style.textTransform === 'uppercase' ? 'none' : 'uppercase';
+                saveState();
+            });
+            document.getElementById('sf-toggle-underline').addEventListener('click', () => {
+                if (!SF.selected) return;
+                SF.selected.style.textDecoration = SF.selected.style.textDecoration === 'underline' ? 'none' : 'underline';
+                saveState();
+            });
+
+            // Paleta rápida de cores
+            document.querySelectorAll('.sf-swatch').forEach(sw => {
+                sw.addEventListener('click', () => {
+                    if (!SF.selected) return;
+                    const prop = sw.dataset.colorTarget;
+                    const color = sw.dataset.color;
+                    SF.selected.style[prop] = color;
+                    if (prop === 'color') {
+                        document.getElementById('sf-text-color').value = color;
+                        document.getElementById('sf-text-color-hex').textContent = color;
+                    } else {
+                        document.getElementById('sf-bg-color').value = color;
+                    }
+                    saveState();
+                });
+            });
+
+            // Caixa
+            document.getElementById('sf-bg-color').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.backgroundColor = e.target.value;
+            });
+            document.getElementById('sf-bg-color').addEventListener('change', saveState);
+            document.getElementById('sf-bg-transparent').addEventListener('click', () => {
+                if (!SF.selected) return;
+                SF.selected.style.backgroundColor = 'transparent';
+                saveState();
+            });
+
+            document.getElementById('sf-opacity').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.opacity = (e.target.value / 100).toString();
+                document.getElementById('sf-opacity-val').textContent = e.target.value + '%';
+            });
+            document.getElementById('sf-opacity').addEventListener('change', saveState);
+
+            document.getElementById('sf-border-width').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                const val = e.target.value;
+                SF.selected.style.borderWidth = val + 'px';
+                SF.selected.style.borderStyle = val > 0 ? 'solid' : 'none';
+                document.getElementById('sf-border-width-val').textContent = val + 'px';
+            });
+            document.getElementById('sf-border-width').addEventListener('change', saveState);
+
+            document.getElementById('sf-border-color').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.borderColor = e.target.value;
+            });
+            document.getElementById('sf-border-color').addEventListener('change', saveState);
+
+            document.getElementById('sf-radius').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.borderRadius = e.target.value + 'px';
+                document.getElementById('sf-radius-val').textContent = e.target.value + 'px';
+            });
+            document.getElementById('sf-radius').addEventListener('change', saveState);
+
+            document.getElementById('sf-padding').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.padding = e.target.value + 'px';
+                document.getElementById('sf-padding-val').textContent = e.target.value + 'px';
+            });
+            document.getElementById('sf-padding').addEventListener('change', saveState);
+
+            // Posição & Tamanho
+            document.getElementById('sf-pos-x').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.dataset.sfTx = e.target.value;
+                document.getElementById('sf-pos-x-val').textContent = e.target.value + 'px';
+                applyTransform(SF.selected);
+            });
+            document.getElementById('sf-pos-x').addEventListener('change', saveState);
+
+            document.getElementById('sf-pos-y').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.dataset.sfTy = e.target.value;
+                document.getElementById('sf-pos-y-val').textContent = e.target.value + 'px';
+                applyTransform(SF.selected);
+            });
+            document.getElementById('sf-pos-y').addEventListener('change', saveState);
+
+            document.getElementById('sf-scale').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.dataset.sfScale = e.target.value;
+                document.getElementById('sf-scale-val').textContent = e.target.value + '%';
+                applyTransform(SF.selected);
+            });
+            document.getElementById('sf-scale').addEventListener('change', saveState);
+
+            document.getElementById('sf-width').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.width = e.target.value;
+                saveState();
+            });
+            document.getElementById('sf-height').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.height = e.target.value;
+                saveState();
+            });
+            document.getElementById('sf-zindex').addEventListener('input', (e) => {
+                if (!SF.selected) return;
+                SF.selected.style.position = SF.selected.style.position || 'relative';
+                SF.selected.style.zIndex = e.target.value;
+                document.getElementById('sf-zindex-val').textContent = e.target.value;
+            });
+            document.getElementById('sf-zindex').addEventListener('change', saveState);
+
+            document.getElementById('sf-reset-transform').addEventListener('click', () => {
+                if (!SF.selected) return;
+                SF.selected.dataset.sfTx = '0';
+                SF.selected.dataset.sfTy = '0';
+                SF.selected.dataset.sfScale = '100';
+                SF.selected.style.transform = '';
+                syncInspectorFromElement(SF.selected);
+                positionQuickBar();
+                saveState();
+                showToast('Posição e escala resetadas');
+            });
+
+            // Foto & Link
+            document.getElementById('sf-select-nearby-img').addEventListener('click', () => {
+                if (SF.nearbyImg) {
+                    selectElement(SF.nearbyImg);
+                    showToast('Foto selecionada! Altere a URL ou faça upload.');
+                }
+            });
+
+            function updateImageSrc(newSrc) {
+                const targetImg = (SF.selected && SF.selected.tagName === 'IMG') ? SF.selected : SF.nearbyImg;
+                if (!targetImg) {
+                    showToast('Selecione uma imagem ou bloco com foto primeiro');
+                    return;
+                }
+                targetImg.setAttribute('src', newSrc);
+                saveState();
+                showToast('Foto atualizada com sucesso!');
+            }
+
+            document.getElementById('sf-img-url').addEventListener('change', (e) => {
+                if (e.target.value.trim()) updateImageSrc(e.target.value.trim());
+            });
+
+            document.getElementById('sf-img-upload').addEventListener('change', (e) => {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => {
+                    document.getElementById('sf-img-url').value = 'Foto carregada localmente';
+                    updateImageSrc(ev.target.result);
+                };
+                reader.readAsDataURL(file);
+            });
+
+            document.getElementById('sf-img-fit').addEventListener('change', (e) => {
+                const targetImg = (SF.selected && SF.selected.tagName === 'IMG') ? SF.selected : SF.nearbyImg;
+                if (!targetImg) return;
+                targetImg.style.objectFit = e.target.value;
+                saveState();
+            });
+
+            document.getElementById('sf-img-pos').addEventListener('change', (e) => {
+                const targetImg = (SF.selected && SF.selected.tagName === 'IMG') ? SF.selected : SF.nearbyImg;
+                if (!targetImg) return;
+                targetImg.style.objectPosition = e.target.value;
+                saveState();
+            });
+
+            document.getElementById('sf-link-href').addEventListener('change', (e) => {
+                if (!SF.selected) return;
+                const linkEl = SF.selected.tagName === 'A' ? SF.selected : SF.selected.closest('a');
+                if (linkEl) {
+                    linkEl.setAttribute('href', e.target.value.trim());
+                    saveState();
+                    showToast('Link atualizado!');
+                } else {
+                    showToast('O elemento selecionado não é um link <a>');
+                }
+            });
+
+            // Ações de Estrutura (Pai, Duplicar, Ocultar, Excluir)
+            function selectParent() {
+                if (!SF.selected || !SF.selected.parentElement) return;
+                const p = SF.selected.parentElement;
+                if (p === document.body || p === document.documentElement) {
+                    showToast('Você já está no nível mais alto');
+                    return;
+                }
+                selectElement(p);
+            }
+
+            function duplicateSelected() {
+                if (!SF.selected || !SF.selected.parentElement) return;
+                const clone = SF.selected.cloneNode(true);
+                clone.classList.remove('sf-selected', 'sf-hover', 'sf-editing-text');
+                clone.removeAttribute('id');
+                SF.selected.parentElement.insertBefore(clone, SF.selected.nextSibling);
+                selectElement(clone);
+                saveState();
+                showToast('Elemento duplicado!');
+            }
+
+            function deleteSelected() {
+                if (!SF.selected) return;
+                const el = SF.selected;
+                clearSelection();
+                el.remove();
+                saveState();
+                showToast('Elemento removido (use Desfazer se precisar)');
+            }
+
+            function toggleHideSelected() {
+                if (!SF.selected) return;
+                SF.selected.style.display = SF.selected.style.display === 'none' ? '' : 'none';
+                clearSelection();
+                saveState();
+                showToast('Elemento ocultado (use Desfazer para restaurar)');
+            }
+
+            document.getElementById('sf-select-parent-btn').addEventListener('click', selectParent);
+            document.getElementById('sf-quick-parent').addEventListener('click', selectParent);
+            document.getElementById('sf-dup-btn').addEventListener('click', duplicateSelected);
+            document.getElementById('sf-quick-dup').addEventListener('click', duplicateSelected);
+            document.getElementById('sf-del-btn').addEventListener('click', deleteSelected);
+            document.getElementById('sf-quick-del').addEventListener('click', deleteSelected);
+            document.getElementById('sf-hide-btn').addEventListener('click', toggleHideSelected);
+
+            // Inserir Novos Elementos
+            function insertElement(type) {
+                const container = (SF.selected && !['IMG', 'INPUT', 'BR', 'HR'].includes(SF.selected.tagName))
+                    ? SF.selected
+                    : document.querySelector('main section');
+                if (!container) return;
+
+                let newEl;
+                if (type === 'heading') {
+                    newEl = document.createElement('h3');
+                    newEl.className = 'font-display font-black uppercase text-2xl sm:text-3xl text-white my-3';
+                    newEl.innerHTML = 'NOVO TÍTULO <span class="text-energy italic">DESTAQUE</span>';
+                } else if (type === 'text') {
+                    newEl = document.createElement('p');
+                    newEl.className = 'text-lavender text-base leading-relaxed my-2';
+                    newEl.textContent = 'Clique duas vezes para editar este texto livremente na tela.';
+                } else if (type === 'button') {
+                    newEl = document.createElement('a');
+                    newEl.href = '#contato';
+                    newEl.className = 'inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-energy hover:bg-gold text-obsidian font-display font-black uppercase tracking-wider text-xs btn-energy shadow-glow-yellow my-2';
+                    newEl.textContent = 'Novo Botão de Ação';
+                } else if (type === 'badge') {
+                    newEl = document.createElement('span');
+                    newEl.className = 'inline-block px-4 py-1.5 rounded-full bg-energy/15 border border-energy/40 text-energy font-display font-bold text-xs uppercase tracking-widest my-2';
+                    newEl.textContent = '★ Novo Destaque';
+                } else if (type === 'image') {
+                    newEl = document.createElement('img');
+                    newEl.src = 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80';
+                    newEl.alt = 'Nova Imagem';
+                    newEl.className = 'w-full max-w-md h-64 object-cover rounded-2xl border border-white/15 my-3';
+                }
+
+                container.appendChild(newEl);
+                selectElement(newEl);
+                saveState();
+                showToast('Novo elemento inserido!');
+            }
+
+            // =====================================================
+            // CONFIGURAÇÃO GLOBAL DE WHATSAPP
+            // =====================================================
+            document.getElementById('sf-global-btn').addEventListener('click', () => {
+                els.modalTitle.textContent = 'WhatsApp Oficial da Academia';
+                els.modalContent.innerHTML = `
+                    <p style="font-size:12px;color:#B8CCE3;margin-bottom:12px;">
+                        Informe o número com código do país + DDD (apenas números, ex.: 5519999999999). Ele será salvo automaticamente na exportação.
+                    </p>
+                    <input id="sf-wa-input" class="sf-input" type="text" value="${WHATSAPP_NUMBER}" placeholder="5519999999999" style="margin-bottom:14px;">
+                    <button id="sf-wa-save" class="sf-btn sf-btn-primary" style="width:100%;justify-content:center;padding:10px;" type="button">Salvar Número</button>
+                `;
+                els.modal.classList.add('sf-open');
+                document.getElementById('sf-wa-save').addEventListener('click', () => {
+                    const clean = document.getElementById('sf-wa-input').value.replace(/\D/g, '');
+                    if (clean.length >= 10) {
+                        WHATSAPP_NUMBER = clean;
+                        els.modal.classList.remove('sf-open');
+                        showToast('WhatsApp atualizado para: ' + clean);
+                    } else {
+                        showToast('Digite um número válido com DDD');
+                    }
+                });
+            });
+
+            // =====================================================
+            // EXPORTAÇÃO (SITE FINAL LIMPO & EDITÁVEL COM STUDIO)
+            // =====================================================
+            function buildExportHtml(includeStudio) {
+                const prevSelected = SF.selected;
+                clearSelection();
+
+                const clone = document.documentElement.cloneNode(true);
+
+                // Remove classes de estado ativo do Studio no clone
+                const cloneBody = clone.querySelector('body');
+                if (cloneBody) {
+                    cloneBody.classList.remove('sf-active-mode', 'sf-drag-cursor');
+                    cloneBody.style.overflow = '';
+                }
+
+                // Garante que o header não fique deslocado
+                const cloneHeader = clone.querySelector('#main-header');
+                if (cloneHeader) cloneHeader.style.top = '';
+
+                // Reseta animações de scroll e contadores para rodarem suavemente no site exportado
+                clone.querySelectorAll('.reveal').forEach(r => r.classList.remove('active'));
+                clone.querySelectorAll('.counter').forEach(c => {
+                    c.removeAttribute('data-animated');
+                    c.textContent = '0';
+                });
+
+                // Limpa atributos de edição temporários
+                clone.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+                clone.querySelectorAll('.sf-selected, .sf-hover, .sf-editing-text').forEach(el => {
+                    el.classList.remove('sf-selected', 'sf-hover', 'sf-editing-text');
+                });
+
+                if (includeStudio) {
+                    // Fecha painéis do Studio para abrir limpo com o botão flutuante pronto
+                    const tb = clone.querySelector('#sf-toolbar');
+                    const insp = clone.querySelector('#sf-inspector');
+                    const qb = clone.querySelector('#sf-quick-bar');
+                    const ln = clone.querySelector('#sf-launcher');
+                    const md = clone.querySelector('#sf-modal');
+                    if (tb) tb.classList.remove('sf-open');
+                    if (insp) insp.classList.remove('sf-open');
+                    if (qb) qb.style.display = 'none';
+                    if (ln) ln.style.display = 'inline-flex';
+                    if (md) md.classList.remove('sf-open');
+                } else {
+                    // Remove absolutamente tudo do Studio Factory para o Site Final limpo
+                    clone.querySelectorAll('[data-studio-factory="true"]').forEach(node => node.remove());
+                    clone.querySelectorAll('[data-sf-tx],[data-sf-ty],[data-sf-scale]').forEach(el => {
+                        el.removeAttribute('data-sf-tx');
+                        el.removeAttribute('data-sf-ty');
+                        el.removeAttribute('data-sf-scale');
+                    });
+                }
+
+                // Atualiza o WHATSAPP_NUMBER no script principal do clone
+                clone.querySelectorAll('script:not([data-studio-factory])').forEach(sc => {
+                    if (sc.textContent && sc.textContent.includes('WHATSAPP_NUMBER')) {
+                        sc.textContent = sc.textContent.replace(
+                            /let\s+WHATSAPP_NUMBER\s*=\s*['"][^'"]*['"];/,
+                            `let WHATSAPP_NUMBER = '${WHATSAPP_NUMBER}';`
+                        );
+                    }
+                });
+
+                if (prevSelected) selectElement(prevSelected);
+
+                return '<!DOCTYPE html>\n' + clone.outerHTML;
+            }
+
+            function triggerExport(includeStudio) {
+                const html = buildExportHtml(includeStudio);
+                SF.lastExportHtml = html;
+                const filename = includeStudio
+                    ? 'body-action-studio-editavel.html'
+                    : 'body-action-site-final.html';
+
+                // Dispara download do arquivo .html
+                try {
+                    const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = filename;
+                    document.body.appendChild(a);
+                    a.click();
+                    a.remove();
+                    setTimeout(() => URL.revokeObjectURL(url), 2000);
+                } catch (err) {
+                    console.error('Erro no download automático:', err);
+                }
+
+                // Abre modal de confirmação + opção de copiar código (útil em previews/iframes)
+                els.modalTitle.textContent = includeStudio ? 'Exportado com Studio Factory' : 'Site Final Exportado!';
+                els.modalContent.innerHTML = `
+                    <p style="font-size:12px;color:#B8CCE3;line-height:1.5;margin-bottom:14px;">
+                        ${includeStudio
+                            ? 'O arquivo <strong style="color:#fff;">' + filename + '</strong> foi gerado com todas as suas alterações e o <strong>Studio Factory</strong> embutido para você continuar editando quando quiser.'
+                            : 'O arquivo <strong style="color:#fff;">' + filename + '</strong> foi gerado limpo, leve e pronto para publicar — sem nenhum código ou botão do Studio Factory.'}
+                    </p>
+                    <textarea id="sf-export-code-box" readonly class="sf-textarea" rows="5" style="font-family:monospace;font-size:10px;margin-bottom:12px;"></textarea>
+                    <div style="display:flex;gap:8px;">
+                        <button id="sf-copy-export-btn" class="sf-btn sf-btn-primary" style="flex:1;justify-content:center;padding:10px;" type="button">📋 Copiar HTML Completo</button>
+                    </div>
+                `;
+                const box = document.getElementById('sf-export-code-box');
+                box.value = html;
+                els.modal.classList.add('sf-open');
+
+                document.getElementById('sf-copy-export-btn').addEventListener('click', () => {
+                    box.select();
+                    document.execCommand('copy');
+                    showToast('HTML completo copiado para a área de transferência!');
+                });
+            }
+
+            // =====================================================
+            // BINDINGS DA BARRA SUPERIOR
+            // =====================================================
+            els.launcher.addEventListener('click', openStudio);
+            document.getElementById('sf-close-btn').addEventListener('click', closeStudio);
+            document.getElementById('sf-undo-btn').addEventListener('click', undo);
+            document.getElementById('sf-redo-btn').addEventListener('click', redo);
+
+            document.getElementById('sf-mode-select').addEventListener('click', () => {
+                SF.dragMode = false;
+                document.body.classList.remove('sf-drag-cursor');
+                document.getElementById('sf-mode-select').classList.add('sf-btn-active');
+                document.getElementById('sf-mode-drag').classList.remove('sf-btn-active');
+                showToast('Modo Selecionar & Editar');
+            });
+
+            document.getElementById('sf-mode-drag').addEventListener('click', () => {
+                SF.dragMode = true;
+                document.body.classList.add('sf-drag-cursor');
+                document.getElementById('sf-mode-drag').classList.add('sf-btn-active');
+                document.getElementById('sf-mode-select').classList.remove('sf-btn-active');
+                showToast('Modo Arrastar Livre: clique e arraste qualquer item');
+            });
+
+            document.getElementById('sf-toggle-inspector').addEventListener('click', () => {
+                els.inspector.classList.toggle('sf-open');
+            });
+
+            document.getElementById('sf-export-final-btn').addEventListener('click', () => triggerExport(false));
+            document.getElementById('sf-export-studio-btn').addEventListener('click', () => triggerExport(true));
+
+            document.getElementById('sf-modal-close').addEventListener('click', () => els.modal.classList.remove('sf-open'));
+            els.modal.addEventListener('click', (e) => {
+                if (e.target === els.modal) els.modal.classList.remove('sf-open');
+            });
+
+            window.StudioFactory = { insertElement, openStudio, closeStudio };
+        })();
+    </script>
 </body>
 </html>
