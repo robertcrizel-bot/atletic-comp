@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia Atletic Comp | Musculação, Natação & Bike Indoor em São José do Rio Pardo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#060a12',
+              card: '#0e1525',
+              cyan: '#0ea5e9',
+              orange: '#f97316'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-orange selection:text-white overflow-x-hidden">
+
+  <!-- Barra de Navegação Fixa -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-brand-dark/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <img
+          src="atleticcomp.oficial/perfil_avatar.jpg"
+          onerror="this.src='https://placehold.co/96x96/0ea5e9/ffffff?text=AC'"
+          alt="Logo Atletic Comp"
+          class="w-11 h-11 rounded-full object-cover border-2 border-brand-cyan group-hover:border-brand-orange transition"
+        />
+        <div>
+          <span class="text-lg sm:text-xl font-black tracking-tight text-white block leading-none">
+            ATLETIC <span class="text-brand-cyan">COMP</span>
+          </span>
+          <span class="text-[11px] text-slate-400 font-medium tracking-wider uppercase">São José do Rio Pardo</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-300">
+        <a href="#modalidades" class="hover:text-brand-cyan transition">Modalidades</a>
+        <a href="#estrutura" class="hover:text-brand-cyan transition">Estrutura & Vídeos</a>
+        <a href="#bar" class="hover:text-brand-cyan transition">Bar & Nutrição</a>
+        <a href="#avaliacoes" class="hover:text-brand-cyan transition">Avaliações (4,7 ★)</a>
+        <a href="#horarios" class="hover:text-brand-cyan transition">Horários & Local</a>
+      </nav>
+
+      <a
+        href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Academia%20Atletic%20Comp%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental!"
+        target="_blank"
+        rel="noopener"
+        class="px-4 sm:px-5 py-2.5 rounded-xl bg-brand-orange hover:bg-orange-500 text-white text-xs sm:text-sm font-extrabold shadow-lg shadow-orange-600/25 transition flex items-center gap-2 shrink-0"
+      >
+        <span>Aula Experimental</span>
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section com Vídeo Real de Fundo -->
+  <section id="inicio" class="relative min-h-[92vh] pt-28 pb-16 flex items-center overflow-hidden">
+    <video
+      src="atleticcomp.oficial/2878622328196831558.mp4"
+      poster="atleticcomp.oficial/google_maps/maps_001.jpg"
+      autoplay muted loop playsinline
+      class="absolute inset-0 w-full h-full object-cover opacity-35 scale-105"
+    ></video>
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/90 to-brand-dark/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-brand-dark/60"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-cyan/15 border border-brand-cyan/35 text-brand-cyan text-xs font-bold">
+          <span>★ 4,7 NO GOOGLE (75 AVALIAÇÕES)</span>
+          <span class="text-slate-600">•</span>
+          <span>ABERTA ATÉ MEIA-NOITE</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.08] tracking-tight">
+          Sua melhor versão começa na <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-orange">Atletic Comp.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          Musculação completa, natação do bebê à melhor idade, hidroginástica e bike indoor em São José do Rio Pardo. Professores atenciosos, estrutura higienizada e horários estendidos até 00h.
+        </p>
+
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a
+            href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Quero%20agendar%20minha%20aula%20experimental%20na%20Atletic%20Comp!"
+            target="_blank"
+            rel="noopener"
+            class="px-7 py-4 rounded-2xl bg-brand-orange hover:bg-orange-500 text-white font-extrabold text-sm sm:text-base shadow-xl shadow-orange-600/30 transition"
+          >
+            Agendar Aula Experimental Grátis
+          </a>
+          <a
+            href="#estrutura"
+            class="px-7 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-white font-bold text-sm sm:text-base transition"
+          >
+            Ver Vídeos & Espaço
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg border-t border-slate-800/90">
+          <div>
+            <p class="text-2xl sm:text-3xl font-black text-white">05h30–00h</p>
+            <p class="text-xs text-slate-400">Terça a Sexta-feira</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-black text-brand-cyan">4,7 ★</p>
+            <p class="text-xs text-slate-400">Nota no Google Maps</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-black text-brand-orange">+4</p>
+            <p class="text-xs text-slate-400">Modalidades Completas</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Destaque Lateral -->
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl bg-brand-card/90 backdrop-blur-md border border-slate-800 p-5 sm:p-6 shadow-2xl space-y-4">
+          <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-black">
+            <img
+              src="atleticcomp.oficial/google_maps/maps_002.jpg"
+              onerror="this.src='atleticcomp.oficial/2877153968897285372.webp'"
+              alt="Estrutura Atletic Comp"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-dark/85 text-brand-cyan text-xs font-bold border border-brand-cyan/30">
+              Av. Santos Dumont, 444
+            </span>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-lg font-bold text-white">Formando Campeões e Saúde</h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              Do bebê à melhor idade — incluindo talentos revelados na nossa piscina que hoje defendem clubes como o Sport Club Corinthians.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-slate-800 text-xs text-slate-300">
+            <span>📍 Jardim Aeroporto, SJRP</span>
+            <a href="#horarios" class="text-brand-orange font-bold hover:underline">Ver horários →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidades -->
+  <section id="modalidades" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-brand-cyan">Treino Completo em Um Só Lugar</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-white">Nossas Modalidades</h2>
+      <p class="text-sm sm:text-base text-slate-400">Acompanhamento próximo com professores qualificados para cada objetivo e faixa etária.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: Musculação -->
+      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-orange/60 transition overflow-hidden flex flex-col">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+          <img
+            src="atleticcomp.oficial/google_maps/maps_003.jpg"
+            onerror="this.src='atleticcomp.oficial/2925633518635138811.jpg'"
+            alt="Musculação Atletic Comp"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Força & Hipertrofia</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Musculação</h3>
+            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+              Equipamentos conservados e higienizados, treinos personalizados e professores presentes no salão do início ao fim.
+            </p>
+          </div>
+          <a href="https://wa.me/5519988475441?text=Quero%20saber%20os%20planos%20de%20Muscula%C3%A7%C3%A3o!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-orange hover:underline">
+            Consultar planos →
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2: Natação -->
+      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 transition overflow-hidden flex flex-col">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+          <img
+            src="atleticcomp.oficial/2877153968897285372.webp"
+            onerror="this.src='atleticcomp.oficial/google_maps/maps_004.jpg'"
+            alt="Natação Atletic Comp"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-cyan">Bebês, Infantil & Adulto</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Natação</h3>
+            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+              Segurança aquática desde a infância até o aperfeiçoamento técnico e formação de atletas de campeonato.
+            </p>
+          </div>
+          <a href="https://wa.me/5519988475441?text=Quero%20informa%C3%A7%C3%B5es%20sobre%20aulas%20de%20Nata%C3%A7%C3%A3o!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-cyan hover:underline">
+            Ver turmas e idades →
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3: Hidroginástica -->
+      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-cyan/60 transition overflow-hidden flex flex-col">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+          <img
+            src="atleticcomp.oficial/3578135880329919334_3578135860541271898.jpg"
+            onerror="this.src='atleticcomp.oficial/google_maps/maps_005.jpg'"
+            alt="Hidroginástica Atletic Comp"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-cyan">Saúde & Bem-estar</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Hidroginástica</h3>
+            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+              Turmas animadas manhã, tarde e noite! Zero impacto articular, condicionamento físico e muita integração.
+            </p>
+          </div>
+          <a href="https://wa.me/5519988475441?text=Quero%20saber%20os%20hor%C3%A1rios%20de%20Hidrogin%C3%A1stica!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-cyan hover:underline">
+            Conhecer horários →
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 4: Bike Indoor / Spinning -->
+      <div class="rounded-3xl bg-brand-card border border-slate-800 hover:border-brand-orange/60 transition overflow-hidden flex flex-col">
+        <div class="aspect-[4/3] overflow-hidden bg-slate-900">
+          <img
+            src="atleticcomp.oficial/google_maps/maps_006.jpg"
+            onerror="this.src='atleticcomp.oficial/2897743533671972296_2897743529519468047.jpg'"
+            alt="Bike Indoor Spinning"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange">Alta Queima Calórica</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Bike Indoor / Spinning</h3>
+            <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+              Aulas energéticas de spinning para resistência cardiovascular, superação e muita disposição.
+            </p>
+          </div>
+          <a href="https://wa.me/5519988475441?text=Quero%20agendar%20uma%20aula%20de%20Bike%20Indoor%20/%20Spinning!" target="_blank" rel="noopener" class="text-xs font-bold text-brand-orange hover:underline">
+            Reservar bike →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Vídeos & Estrutura Real -->
+  <section id="estrutura" class="py-20 bg-[#080d18] border-y border-slate-800/80 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-orange">Por Dentro da Academia</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">Aulas, Eventos & Estrutura Real</h2>
+        </div>
+        <div class="flex gap-2" id="filter-tabs">
+          <button onclick="filterGallery('all')" class="filter-btn px-4 py-2 rounded-xl bg-brand-cyan text-slate-950 text-xs font-extrabold cursor-pointer">Tudo</button>
+          <button onclick="filterGallery('video')" class="filter-btn px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Vídeos em Ação</button>
+          <button onclick="filterGallery('foto')" class="filter-btn px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold cursor-pointer">Fotos do Espaço</button>
+        </div>
+      </div>
+
+      <div id="media-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Vídeo 1 -->
+        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <video src="atleticcomp.oficial/3789626769822063634_3789625320572613495.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-cyan uppercase">Vídeo • Natação</span>
+            <p class="text-sm text-slate-300 mt-1">Festival Interno de Natação da Academia Atletic Comp.</p>
+          </div>
+        </div>
+
+        <!-- Vídeo 2 -->
+        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <video src="atleticcomp.oficial/3578134142764077420_3578133029981629147.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Vídeo • Hidroginástica</span>
+            <p class="text-sm text-slate-300 mt-1">Energia total nas aulas especiais da turma da noite.</p>
+          </div>
+        </div>
+
+        <!-- Vídeo 3 -->
+        <div data-type="video" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <video src="atleticcomp.oficial/3022307436175275418_3022307361330313848.mp4" controls muted loop playsinline class="w-full aspect-video object-cover bg-black"></video>
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-cyan uppercase">Vídeo • Conveniência</span>
+            <p class="text-sm text-slate-300 mt-1">Bar da Atletic Comp aberto desde as 6h da manhã.</p>
+          </div>
+        </div>
+
+        <!-- Foto 1 -->
+        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <img src="atleticcomp.oficial/google_maps/maps_007.jpg" alt="Estrutura interna" class="w-full aspect-video object-cover" />
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Estrutura • Salão</span>
+            <p class="text-sm text-slate-300 mt-1">Aparelhos modernos e ambiente climatizado e organizado.</p>
+          </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <img src="atleticcomp.oficial/3789605600028975505_3789605578495365023.jpg" alt="Festival de Natação" class="w-full aspect-video object-cover" />
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-cyan uppercase">Comunidade</span>
+            <p class="text-sm text-slate-300 mt-1">Incentivo ao esporte em todas as fases da vida.</p>
+          </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div data-type="foto" class="media-card rounded-2xl bg-brand-card border border-slate-800 overflow-hidden">
+          <img src="atleticcomp.oficial/google_maps/maps_008.jpg" alt="Piscina e estrutura" class="w-full aspect-video object-cover" />
+          <div class="p-4">
+            <span class="text-[11px] font-bold text-brand-orange uppercase">Ambiente</span>
+            <p class="text-sm text-slate-300 mt-1">Espaço completo na Av. Santos Dumont, 444.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferencial: Bar da Atletic Comp -->
+  <section id="bar" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="rounded-3xl bg-gradient-to-br from-brand-card to-[#111b30] border border-slate-800 p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <span class="inline-block px-3 py-1 rounded-full bg-brand-orange/15 text-brand-orange text-xs font-extrabold uppercase">
+          Comodidade Pré e Pós-Treino
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white">Bar da Atletic Comp</h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Treinou cedo ou saiu direto para o trabalho? Nosso bar funciona a partir das <strong>06:00 da manhã</strong> com sucos naturais, café fresquinho, salgados, salada de frutas e ponto de venda oficial dos brownies artesanais <strong>Dois Amores</strong>.
+        </p>
+        <div class="flex flex-wrap gap-3 text-xs font-bold text-slate-200">
+          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">☕ Café & Sucos Naturais</span>
+          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">🍓 Salada de Frutas</span>
+          <span class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700">🍫 Brownies Dois Amores</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <img
+          src="atleticcomp.oficial/3946312719344673438.jpg"
+          onerror="this.src='atleticcomp.oficial/3022307436175275418_3022307430059903222.webp'"
+          alt="Bar Atletic Comp"
+          class="w-full rounded-2xl object-cover aspect-[4/3] border border-slate-700 shadow-xl"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Avaliações Reais do Google Maps -->
+  <section id="avaliacoes" class="py-20 bg-[#080d18] border-y border-slate-800/80 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-300 text-xs font-extrabold">
+          ★★★★★ NOTA 4,7 DE 5 NO GOOGLE MAPS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black text-white">Quem Treina Aqui Recomenda</h2>
+        <p class="text-sm text-slate-400">Depoimentos reais verificados no perfil oficial da Academia Atletic Comp no Google.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Academia top, muito boa. Os equipamentos são bem conservados e higienizados. Eu hiper recomendo essa academia para você que está parado."</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Leonardo Teixeira • Aluno Google</p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Já faz 3 anos que faço hidroginástica. Amo demais. Todos são maravilhosos!"</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Cida Soares • Aluna Google</p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Amo as aulas de spinning com a Marô de Pauli! Energia incrível em todas as aulas."</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Fernanda Santos • Aluna Google</p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Os professores são excelentes, muito atenciosos."</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Liliane Oliveira do Nascimento • Aluna Google</p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Academia acessível. Atendimento e profissionais ótimos. Vale a pena conhecer!"</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Elisete Locatelli • Aluna Google</p>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-slate-800 p-6 space-y-3">
+          <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+          <p class="text-sm text-slate-300 leading-relaxed">"Excelente ambiente e grandes profissionais. Ótimas aulas e professores."</p>
+          <p class="text-xs font-bold text-white pt-2 border-t border-slate-800">Matheus Andrade • Aluno Google</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horários & Localização -->
+  <section id="horarios" class="py-20 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+      <!-- Horários -->
+      <div class="lg:col-span-6 rounded-3xl bg-brand-card border border-slate-800 p-7 sm:p-8 flex flex-col justify-between space-y-6">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-cyan">Flexibilidade Total</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Horários de Funcionamento</h2>
+          <p class="text-sm text-slate-400 mt-1">Horário estendido até meia-noite para você treinar sem pressa.</p>
+
+          <ul class="mt-6 space-y-3 text-sm">
+            <li class="flex justify-between py-2.5 border-b border-slate-800">
+              <span class="text-slate-300 font-medium">Segunda-feira</span>
+              <span class="text-white font-bold">05:30–12:00 • 13:00–21:30</span>
+            </li>
+            <li class="flex justify-between py-2.5 border-b border-slate-800">
+              <span class="text-slate-300 font-medium">Terça a Sexta-feira</span>
+              <span class="text-brand-cyan font-extrabold">05:30 às 00:00</span>
+            </li>
+            <li class="flex justify-between py-2.5 border-b border-slate-800">
+              <span class="text-slate-300 font-medium">Sábado</span>
+              <span class="text-brand-cyan font-extrabold">08:00 às 00:00</span>
+            </li>
+            <li class="flex justify-between py-2.5">
+              <span class="text-slate-400">Domingo</span>
+              <span class="text-slate-500 font-semibold">Fechado</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-4 border-t border-slate-800 flex flex-wrap gap-3">
+          <a
+            href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Gostaria%20de%20saber%20os%20valores%20dos%20planos%20da%20Atletic%20Comp."
+            target="_blank"
+            rel="noopener"
+            class="flex-1 text-center py-3.5 px-5 rounded-xl bg-brand-orange hover:bg-orange-500 text-white font-extrabold text-sm transition"
+          >
+            WhatsApp: (19) 98847-5441
+          </a>
+          <a
+            href="tel:+551936816399"
+            class="py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm transition"
+          >
+            Fixo: (19) 3681-6399
+          </a>
+        </div>
+      </div>
+
+      <!-- Endereço & Mapa -->
+      <div class="lg:col-span-6 rounded-3xl bg-brand-card border border-slate-800 p-7 sm:p-8 flex flex-col justify-between space-y-6">
+        <div class="space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-orange">Onde Estamos</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white">Fácil Acesso em Rio Pardo</h2>
+          <p class="text-sm text-slate-300">
+            📍 <strong>Av. Santos Dumont, 444</strong> — Jardim Aeroporto, São José do Rio Pardo - SP, CEP 13720-000
+          </p>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-700 h-64 bg-slate-900">
+          <iframe
+            title="Mapa Academia Atletic Comp"
+            src="https://www.google.com/maps?q=-21.6116704,-46.8902625&z=16&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/place/Academia+Atletic+Comp/@-21.6116704,-46.8902625,17z"
+          target="_blank"
+          rel="noopener"
+          class="w-full text-center py-3.5 px-5 rounded-xl bg-brand-cyan/15 hover:bg-brand-cyan/25 border border-brand-cyan/40 text-brand-cyan font-extrabold text-sm transition"
+        >
+          Abrir Rota no Google Maps ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-slate-800/80 py-10 px-4 sm:px-6 text-center text-xs text-slate-500 space-y-2">
+    <p class="text-slate-300 font-bold text-sm">Academia Atletic Comp • São José do Rio Pardo - SP</p>
+    <p>Av. Santos Dumont, 444 - Jardim Aeroporto • WhatsApp (19) 98847-5441 • Instagram @atleticcomp.oficial</p>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="https://wa.me/5519988475441?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Atletic%20Comp%20e%20quero%20agendar%20uma%20aula%20experimental!"
+    target="_blank"
+    rel="noopener"
+    aria-label="Falar no WhatsApp"
+    class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-2xl shadow-emerald-500/40 flex items-center justify-center transition transform hover:scale-105"
+  >
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+  </a>
+
+  <script>
+    function filterGallery(type) {
+      document.querySelectorAll('.media-card').forEach(card => {
+        if (type === 'all' || card.dataset.type === type) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-brand-cyan', 'text-slate-950', 'font-extrabold');
+        btn.classList.add('bg-slate-800', 'text-slate-300', 'font-bold');
+      });
+      event.target.classList.remove('bg-slate-800', 'text-slate-300', 'font-bold');
+      event.target.classList.add('bg-brand-cyan', 'text-slate-950', 'font-extrabold');
+    }
+  </script>
+</body>
+</html>
