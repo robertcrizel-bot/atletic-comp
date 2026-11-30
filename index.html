@@ -534,6 +534,111 @@
             }
 
         }
+        /* Responsividade mobile seguindo o padrão estrutural aprovado da Body Action */
+        @media (max-width: 767px) {
+            *, *::before, *::after { box-sizing: border-box; }
+            html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+            body { font-size: 14px; }
+            #main-header { padding: 10px 14px !important; }
+            #main-header img { width: 112px !important; max-height: 54px !important; }
+            #main-header .max-w-7xl { width: 100%; }
+
+            section[id] {
+                width: 100%;
+                max-width: 100%;
+                scroll-margin-top: 58px !important;
+                padding: 30px 16px !important;
+            }
+            section[id] > .max-w-7xl,
+            #inicio > .max-w-7xl {
+                width: 100%;
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            section[id] h1 { font-size: clamp(28px, 8vw, 36px) !important; line-height: 1.02 !important; }
+            section[id] h2 { font-size: clamp(23px, 6.5vw, 29px) !important; line-height: 1.1 !important; }
+            section[id] h3 { line-height: 1.2 !important; }
+            section[id] p { line-height: 1.5; }
+
+            #inicio {
+                min-height: 0 !important;
+                padding: 76px 16px 28px !important;
+            }
+            #inicio > .max-w-7xl {
+                display: grid !important;
+                grid-template-columns: minmax(0, 1fr) !important;
+                gap: 22px !important;
+                padding: 0 !important;
+            }
+            #inicio > .max-w-7xl > div { min-width: 0; width: 100%; }
+            #inicio h1 { margin-bottom: 12px !important; }
+            #inicio p { font-size: 14px !important; margin-bottom: 14px !important; }
+            #inicio .btn-energy,
+            #inicio a[href="#modalidades"] {
+                width: 100% !important;
+                min-height: 46px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 12px 14px !important;
+                font-size: 12px !important;
+                text-align: center;
+            }
+            #inicio .flex.flex-wrap.items-center { flex-direction: column; align-items: stretch; gap: 10px !important; }
+            #inicio .glass-card { padding: 12px !important; }
+            #inicio .glass-card > img { height: 190px !important; }
+            #inicio .glass-card .p-3 { padding: 10px 4px 2px !important; }
+            #inicio .glass-card h2 { font-size: 19px !important; }
+            #inicio .glass-card p { font-size: 12px !important; }
+            #inicio .flex.flex-wrap.gap-4 { gap: 14px !important; margin-top: 12px !important; padding-top: 12px !important; }
+            #inicio .flex.flex-wrap.gap-4 strong { font-size: 23px !important; }
+
+            #manifesto .grid,
+            #modalidades .grid,
+            #comunidade .grid,
+            #planos .grid,
+            #contato .grid { min-width: 0; }
+            #manifesto .grid.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+            #manifesto figure { border-radius: 12px !important; }
+            #manifesto figcaption { padding: 8px !important; font-size: 10px !important; }
+
+            #modalidades .grid.grid-cols-1 { grid-template-columns: minmax(0, 1fr) !important; gap: 14px !important; }
+            #modalidades article { height: 300px !important; min-height: 300px !important; }
+            #modalidades article > div.absolute.inset-0.p-6,
+            #modalidades article > div.absolute.inset-0.p-6.sm\\:p-7 { padding: 14px !important; }
+            #modalidades article h3 { font-size: 21px !important; margin-bottom: 6px !important; }
+            #modalidades article p { font-size: 12px !important; line-height: 1.4 !important; margin-bottom: 10px !important; }
+            #modalidades article button { padding: 9px 12px !important; font-size: 10px !important; }
+
+            #comunidade .grid.grid-cols-1.md\\:grid-cols-12 { grid-template-columns: minmax(0, 1fr) !important; gap: 12px !important; }
+            #comunidade .md\\:col-span-7,
+            #comunidade .md\\:col-span-5 { grid-column: auto !important; }
+            #comunidade .md\\:col-span-7 { height: 260px !important; }
+            #comunidade .md\\:col-span-5 > div { height: 175px !important; }
+            #comunidade .grid.grid-cols-1.md\\:grid-cols-2 { grid-template-columns: minmax(0, 1fr) !important; }
+
+            #planos > .max-w-7xl > .grid { grid-template-columns: minmax(0, 1fr) !important; gap: 14px !important; }
+            #planos .glass-card,
+            #planos .plan-featured { padding: 20px !important; }
+            #planos .my-8 { margin-top: 16px !important; margin-bottom: 16px !important; }
+            #planos ul { margin-bottom: 18px !important; }
+            #planos button { min-height: 44px; padding: 12px !important; }
+            #planos .text-5xl,
+            #planos .text-6xl { font-size: 38px !important; }
+
+            #horarios #schedule-grid { grid-template-columns: minmax(0, 1fr) !important; }
+            #horarios [role="tablist"] { display: flex; flex-wrap: wrap; gap: 7px !important; }
+            #horarios [role="tablist"] button { padding: 8px 11px !important; font-size: 10px !important; }
+
+            #contato > .max-w-7xl { grid-template-columns: minmax(0, 1fr) !important; gap: 14px !important; }
+            #contato .glass-card { padding: 20px !important; }
+            #contato .space-y-6 { gap: 16px !important; }
+            #contato iframe,
+            #contato .min-h-\\[380px\\] { min-height: 280px !important; }
+            #contato .flex.flex-wrap.gap-3 { gap: 8px !important; }
+            #contato .flex.flex-wrap.gap-3 > * { min-width: 0; padding: 12px 10px !important; }
+        }
     </style>
 </head>
 <body class="text-white antialiased selection:bg-energy selection:text-obsidian relative">
