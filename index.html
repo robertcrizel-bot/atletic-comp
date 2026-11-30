@@ -529,13 +529,43 @@
         /* Ajuste exclusivo do carrossel do topo no mobile */
         @media (max-width: 767px) {
             #inicio #hero-bg {
-                height: min(38vh, 300px);
+                height: min(34vh, 250px);
                 bottom: auto;
             }
             #inicio #hero-slide-img {
                 object-position: center 25% !important;
                 opacity: 0.8 !important;
             }
+
+            /* Redimensionamento geral para caber melhor na tela do celular */
+            html { font-size: 14px !important; }
+            body { font-size: 14px; overflow-x: clip; }
+            header#main-header { padding: 10px 12px !important; }
+            section[id] {
+                scroll-margin-top: 64px !important;
+                padding-top: 3rem !important;
+                padding-bottom: 3rem !important;
+            }
+            section[id] h1 { font-size: clamp(1.8rem, 7vw, 2.35rem) !important; line-height: 1.12 !important; }
+            section[id] h2 { font-size: clamp(1.55rem, 6vw, 1.9rem) !important; line-height: 1.18 !important; }
+            section[id] h3 { font-size: 1.08rem !important; line-height: 1.25 !important; }
+            section[id] p { font-size: 0.92rem; line-height: 1.5; }
+            section[id] .text-5xl,
+            section[id] .text-6xl,
+            section[id] .text-7xl,
+            section[id] .text-8xl { font-size: 2rem !important; line-height: 1.12 !important; }
+            section[id] .py-24,
+            section[id] .py-20,
+            section[id] .py-16 { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; }
+            section[id] .px-10,
+            section[id] .px-8 { padding-left: 1rem !important; padding-right: 1rem !important; }
+            section[id] .gap-10,
+            section[id] .gap-12 { gap: 1.25rem !important; }
+            section[id] .rounded-3xl { border-radius: 1rem !important; }
+            section[id] img,
+            section[id] video { max-width: 100%; }
+            #inicio .hero-mobile-booking-cta { top: 0 !important; }
+            #inicio .max-w-7xl { padding-left: 1rem; padding-right: 1rem; }
         }
     </style>
 </head>
