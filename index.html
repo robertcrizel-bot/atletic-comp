@@ -1097,7 +1097,8 @@
                     return;
                 }
 
-                const message = `Olá, Academia Atletic Comp! 💪✨ Me chamo *${name}* (${phone}) e tenho interesse em: *${modality}*. Gostaria de agendar minha experiência!`;
+                const cleanModality = modality === 'Atendimento Rápido WhatsApp' ? 'atendimento pelo WhatsApp' : modality;
+                const message = `Olá, Academia Atletic Comp! Me chamo ${name} e meu telefone é ${phone}. Tenho interesse em ${cleanModality} e gostaria de agendar uma aula experimental. Poderiam me ajudar?`;
                 const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
                 feedback.textContent = 'Tudo certo! Abrindo seu WhatsApp com a mensagem pronta...';
