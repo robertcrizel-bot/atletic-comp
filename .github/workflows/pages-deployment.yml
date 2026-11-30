@@ -18,7 +18,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Prepare only the website files
+      - name: Get Cloudflare account ID
+        id: account
+        shell: bash
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          ACCOUNT_ID=$(curl -fsS "https://api.cloudflare.com/client/v4/accounts?per_page=50" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            -H "Content-Type: application/json" | jq -r '.result[0].id')
+          test -n "$ACCOUNT_ID" && test "$ACCOUNT_ID" != "null"
+          echo "id=$ACCOUNT_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare website files
         shell: bash
         run: |
           set -euo pipefail
@@ -50,6 +63,6 @@ jobs:
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          accountId: ${{ steps.account.outputs.id }}
           command: pages deploy .deploy --project-name=atletic-comp --branch=atletic-comp
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
